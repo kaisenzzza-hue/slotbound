@@ -1,0 +1,299 @@
+Phase 14 · Bellwood Watch · Source verification
+Godot 4.8.stable.official.6b1d9928d · compatibility renderer · Dummy audio
+Each launch used a copy with a private HOME and a custom Godot user directory.
+
+Backup SHA-256  d438ebe85c3f6a9f8b14448bee0a56ec2db5fe6ab1717e9c6f17aecf0562bcc8
+625 restored source files matched before editing. The archive excludes .godot, backups and external saves.
+Seven player file paths, sizes and modification times matched. All 170 Preview file checksums matched.
+gdparse and gdlint passed on all 26 added or changed scripts.
+
+Final headless runs · 32 passed with --fixed-fps 60
+The repeated checks below also ran with normal timing.
+
+PASS tests/growth_test.gd
+Growth profiles 2150/2150 / awake 86/86 / lock, XP, promotion, undo, retry, replay, both saves / failures = 0
+
+PASS tests/awakening_test.gd
+Awakenings triggered in combat 86/86
+Seven awakenings / 284 checks / failures = 0
+
+PASS tests/arrival_test.gd
+Field arrivals / 369 checks / failures = 0
+
+PASS tests/fate_test.gd
+15 Fate Stones / 30 cases plus claims, deadlines, saves / failures = 0
+
+PASS tests/command_test.gd
+Command / overflow / recovery / legacy / Pearl / failures = 0
+
+PASS tests/long_watch_test.gd
+Difficulty STORY
+Continuous victories 60/60, types 77/77
+Difficulty STANDARD
+Continuous victories 60/60, types 77/77
+Difficulty VETERAN
+Veteran purchases / marks remaining 73
+Continuous victories 60/60, types 77/77
+Long Watch / failures = 0
+
+PASS tests/mixed_test.gd
+STORY victories 12/12
+STANDARD victories 12/12
+VETERAN victories 12/12
+Masteries 86/86, mixed-party victories 12/12, migration, replacement and replay / failures = 0
+
+PASS tests/solo_test.gd
+Opening wave / 6 defeated / Ward HP 36.5 / tick 483 / paused false
+Solo starts, restarts, legacy team and wave 1 / failures = 0
+
+PASS tests/arena_test.gd
+Wave 1 / 6 defeated / 5 standing / 9.1s
+Wave 2 / 7 defeated / 5 standing / 6.0s
+Wave 3 / 6 defeated / 5 standing / 6.6s
+Wave 4 / 5 defeated / 5 standing / 9.9s
+Wave 5 / 12 defeated / 6 standing / 9.9s
+Wave 6 / 11 defeated / 6 standing / 10.0s
+Wave 7 / 12 defeated / 6 standing / 8.4s
+Wave 8 / 6 defeated / 6 standing / 12.9s
+Wave 9 / 12 defeated / 7 standing / 12.9s
+Wave 10 / 15 defeated / 7 standing / 10.4s
+Wave 11 / 15 defeated / 7 standing / 13.9s
+Wave 12 / 16 defeated / 6 standing / 19.6s
+Arena failures = 0
+
+PASS tests/arena_skills_test.gd
+Arena support, targeting and imprints failures = 0
+
+PASS tests/audio_test.gd
+Audio / music, regions, 37 cues, combat, limits, mute, config / failures = 0
+
+PASS tests/balance_test.gd
+Balance / 396 formations / 2292 enemy profiles / 215 allies / support, timing, replay / failures = 0
+
+PASS tests/collection_test.gd
+Field guide / 480 records / 50 honors / filters and recovery / failures = 0
+
+PASS tests/combat_test.gd
+Automatic combat checks passed.
+
+PASS tests/core_effects_test.gd
+Core combat / 96 paired cases, stack and boundaries / failures = 0
+
+PASS tests/encounters_test.gd
+Regional encounters 72/72, enemies 77/77, bosses 18, elites 18 / failures = 0
+
+PASS tests/enemy_effects_test.gd
+Enemy effects 77/77 / failures = 0
+
+PASS tests/entry_test.gd
+Entry / two modes, three difficulties, save previews and replay / failures = 0
+
+PASS tests/form_effects_test.gd
+215 form encounters and full simulations, 120 cooldowns / failures = 0
+
+PASS tests/formation_test.gd
+Formation checks passed.
+
+PASS tests/imprints_test.gd
+Imprint levels 155/155 / failures = 0
+
+PASS tests/item_effects_test.gd
+Independent combat level checks = 131 / 131
+Combat failures = 0
+
+PASS tests/lodge_test.gd
+Lodge / 73 scores / 15 heirlooms / 90 openings / failures = 0
+
+PASS tests/mastery_test.gd
+Mastery skill checks passed.
+
+PASS tests/motion_test.gd
+Motion / 215 allies, 77 foes, feedback, boss, two replays / failures = 0
+
+PASS tests/polish_test.gd
+Polish / 215 forms, 155 seals, 48 cores, 131 levels, pointer and keyboard hints / failures = 0
+
+PASS tests/promotion_test.gd
+Promotion checks passed.
+
+PASS tests/regions_test.gd
+Landscapes / six paintings, Classic and 60 route waves / failures = 0
+
+PASS tests/road_test.gd
+
+PASS tests/trait_flow_test.gd
+Traits / 215 forms / planning, damage, saves and caps / failures = 0
+
+PASS tests/traits_test.gd
+Preview 31 profiles / 119 trait values / failures = 0
+
+PASS tests/wave_test.gd
+Wave checks passed.
+
+Final headless rechecks · normal clock
+
+PASS tests/audio_test.gd
+Audio / music, regions, 37 cues, combat, limits, mute, config / failures = 0
+
+PASS tests/solo_test.gd
+Opening wave / 6 defeated / Ward HP 36.5 / tick 483 / paused false
+Solo starts, restarts, legacy team and wave 1 / failures = 0
+
+PASS tests/growth_test.gd
+Growth profiles 2150/2150 / awake 86/86 / lock, XP, promotion, undo, retry, replay, both saves / failures = 0
+
+PASS tests/awakening_test.gd
+Awakenings triggered in combat 86/86
+Seven awakenings / 284 checks / failures = 0
+
+Window tests · real Godot windows with scripted input and temporary profiles
+
+PASS tests/growth_window.gd · 1280x720 · --fixed-fps 30
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+growth wave 1 / growth / UNIT PROTECTED
+evolution wave 1 / combine / UNLOCK BEFORE DONATING
+comparison wave 1 / traits / UNLOCK BEFORE DONATING
+xp_report wave 1 / report / PROMOTED TO SHATTER
+xp_details wave 1 / details / PROMOTED TO SHATTER
+level_up wave 2 /  / RESTED / +2 SUPPLIES +2 MARKS
+awakened wave 2 /  / RESTED / +2 SUPPLIES +2 MARKS
+mastery wave 2 / growth / RESTED / +2 SUPPLIES +2 MARKS
+sanctum wave 2 /  / UNIT PROTECTED
+Focus lost on wave 2 at tick 123
+Verified focus pause at tick 123 / tapping Resume
+gift_0 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_1 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_2 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_3 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_4 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_5 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_30 wave 1 /  / WARD READY / DRAG TO MOVE
+Rendered seven staged awakening effects and reduced-motion frames
+Growth window / protection, both promotions, level 10, awakening, two victories, reload / failures = 0
+
+PASS tests/growth_window.gd · 640x360 · --fixed-fps 30
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+growth wave 1 / growth / UNIT PROTECTED
+evolution wave 1 / combine / UNLOCK BEFORE DONATING
+comparison wave 1 / traits / UNLOCK BEFORE DONATING
+xp_report wave 1 / report / PROMOTED TO SHATTER
+xp_details wave 1 / details / PROMOTED TO SHATTER
+level_up wave 2 /  / RESTED / +2 SUPPLIES +2 MARKS
+awakened wave 2 /  / RESTED / +2 SUPPLIES +2 MARKS
+mastery wave 2 / growth / RESTED / +2 SUPPLIES +2 MARKS
+sanctum wave 2 /  / UNIT PROTECTED
+gift_0 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_1 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_2 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_3 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_4 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_5 wave 1 /  / WARD READY / DRAG TO MOVE
+gift_30 wave 1 /  / WARD READY / DRAG TO MOVE
+Rendered seven staged awakening effects and reduced-motion frames
+Growth window / protection, both promotions, level 10, awakening, two victories, reload / failures = 0
+
+PASS tests/arrival_window.gd · 1280x720 · --fixed-fps 60
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+twins wave 2 /  / TWINSEED BOWS / 2 JOINED
+guests_resumed wave 2 /  / RUN RESTORED
+guests_fighting wave 2 /  / RUN RESTORED
+guests_cores wave 3 /  / SOCKETED LONG BRIDGE
+Arrival window / failures = 0
+
+PASS tests/mixed_window.gd · 640x360 · --fixed-fps 20
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Focus exited on wave 1 at tick 0
+Wave 1 tick 221 paused false outcome 1 modal report defeated 6
+Wave 2 tick 65 paused false outcome 1 modal report defeated 7
+Wave 3 tick 72 paused false outcome 1 modal report defeated 6
+Wave 4 tick 59 paused false outcome 1 modal report defeated 5
+Wave 5 tick 125 paused false outcome 1 modal report defeated 12
+Wave 6 tick 120 paused false outcome 1 modal report defeated 11
+Wave 7 tick 186 paused false outcome 1 modal report defeated 12
+Wave 8 tick 135 paused false outcome 1 modal report defeated 6
+Wave 9 tick 135 paused false outcome 1 modal report defeated 12
+Wave 10 tick 162 paused false outcome 1 modal report defeated 15
+Wave 11 tick 218 paused false outcome 1 modal report defeated 15
+Wave 12 tick 156 paused false outcome 1 modal report defeated 16
+Fixed-party window 12/12 / failures = 0
+
+PASS tests/long_window.gd · 640x360 · --fixed-fps 10
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Wave 1 / 479 ticks / 1 standing / frame 99 / focus losses 1
+Wave 2 / 226 ticks / 2 standing / frame 147 / focus losses 1
+Wave 3 / 165 ticks / 3 standing / frame 198 / focus losses 1
+Wave 4 / 199 ticks / 4 standing / frame 249 / focus losses 1
+Wave 5 / 159 ticks / 5 standing / frame 292 / focus losses 1
+Wave 6 / 150 ticks / 5 standing / frame 328 / focus losses 1
+Wave 7 / 180 ticks / 6 standing / frame 379 / focus losses 1
+Wave 8 / 203 ticks / 6 standing / frame 419 / focus losses 1
+Wave 9 / 180 ticks / 7 standing / frame 471 / focus losses 1
+Wave 10 / 216 ticks / 7 standing / frame 518 / focus losses 1
+Wave 11 / 189 ticks / 7 standing / frame 566 / focus losses 1
+Wave 12 / 187 ticks / 7 standing / frame 608 / focus losses 1
+Wave 13 / 193 ticks / 7 standing / frame 651 / focus losses 1
+Wave 14 / 182 ticks / 7 standing / frame 692 / focus losses 1
+Wave 15 / 240 ticks / 7 standing / frame 743 / focus losses 1
+Wave 16 / 187 ticks / 7 standing / frame 783 / focus losses 1
+Wave 17 / 246 ticks / 7 standing / frame 833 / focus losses 1
+Wave 18 / 191 ticks / 7 standing / frame 874 / focus losses 1
+Wave 19 / 247 ticks / 7 standing / frame 924 / focus losses 1
+Wave 20 / 299 ticks / 7 standing / frame 983 / focus losses 1
+Wave 21 / 242 ticks / 7 standing / frame 1034 / focus losses 1
+Wave 22 / 200 ticks / 7 standing / frame 1076 / focus losses 1
+Wave 23 / 240 ticks / 7 standing / frame 1125 / focus losses 1
+Wave 24 / 191 ticks / 7 standing / frame 1166 / focus losses 1
+Wave 25 / 260 ticks / 7 standing / frame 1218 / focus losses 1
+Wave 26 / 259 ticks / 7 standing / frame 1270 / focus losses 1
+Wave 27 / 245 ticks / 7 standing / frame 1320 / focus losses 1
+Wave 28 / 239 ticks / 7 standing / frame 1369 / focus losses 1
+Wave 29 / 267 ticks / 7 standing / frame 1422 / focus losses 1
+Wave 30 / 274 ticks / 7 standing / frame 1477 / focus losses 1
+Wave 31 / 244 ticks / 7 standing / frame 1540 / focus losses 1
+Wave 32 / 184 ticks / 7 standing / frame 1580 / focus losses 1
+Wave 33 / 262 ticks / 7 standing / frame 1633 / focus losses 1
+Wave 34 / 213 ticks / 7 standing / frame 1677 / focus losses 1
+Wave 35 / 263 ticks / 7 standing / frame 1730 / focus losses 1
+Wave 36 / 241 ticks / 7 standing / frame 1779 / focus losses 1
+Wave 37 / 259 ticks / 7 standing / frame 1831 / focus losses 1
+Wave 38 / 254 ticks / 7 standing / frame 1882 / focus losses 1
+Wave 39 / 272 ticks / 7 standing / frame 1936 / focus losses 1
+Wave 40 / 369 ticks / 7 standing / frame 2009 / focus losses 1
+Wave 41 / 210 ticks / 7 standing / frame 2055 / focus losses 1
+Wave 42 / 210 ticks / 7 standing / frame 2099 / focus losses 1
+Wave 43 / 229 ticks / 7 standing / frame 2146 / focus losses 1
+Wave 44 / 193 ticks / 7 standing / frame 2187 / focus losses 1
+Wave 45 / 244 ticks / 7 standing / frame 2237 / focus losses 1
+Wave 46 / 247 ticks / 7 standing / frame 2287 / focus losses 1
+Wave 47 / 280 ticks / 7 standing / frame 2343 / focus losses 1
+Wave 48 / 295 ticks / 7 standing / frame 2401 / focus losses 1
+Wave 49 / 282 ticks / 7 standing / frame 2457 / focus losses 1
+Wave 50 / 367 ticks / 7 standing / frame 2527 / focus losses 1
+Wave 51 / 219 ticks / 7 standing / frame 2569 / focus losses 1
+Wave 52 / 235 ticks / 7 standing / frame 2612 / focus losses 1
+Wave 53 / 294 ticks / 7 standing / frame 2665 / focus losses 1
+Wave 54 / 226 ticks / 7 standing / frame 2708 / focus losses 2
+Wave 55 / 297 ticks / 7 standing / frame 2761 / focus losses 2
+Wave 56 / 321 ticks / 7 standing / frame 2818 / focus losses 2
+Wave 57 / 333 ticks / 7 standing / frame 2877 / focus losses 2
+Wave 58 / 319 ticks / 7 standing / frame 2934 / focus losses 2
+Wave 59 / 364 ticks / 7 standing / frame 2999 / focus losses 2
+Wave 60 / 444 ticks / 7 standing / frame 3080 / focus losses 2
+Window wins 60/60 bosses 18/18 focus pauses 1 / failures = 0
+
+Earlier runs and limits
+The initial script load failed on two inferred types. Explicit types fixed both controllers.
+The old arrival comparison expected every field to stay unchanged. The new comparison requires +1 XP as the only change and checks that newcomers begin at zero.
+With accelerated scene timers, the dummy audio driver had too little time to release queued playbacks before exit. Two tests now wait 550 ms by monotonic time and still check cleanup.
+The Classic campaign window uses a predetermined party. The growth window stages an experienced formation and seven effect scenes. These checks do not establish natural availability of all masteries in one run.
+The paid random recruitment flow, physical input devices, audible output and Phase 12 packaged builds were outside this pass.

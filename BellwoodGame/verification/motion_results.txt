@@ -1,0 +1,121 @@
+Bellwood Watch · Phase 5 · Godot 4.8 stable · macOS
+
+Headless suites, all 27 exited zero
+arena_skills       Arena support, targeting and imprints failures = 0
+arena              Arena failures = 0
+combat             Automatic combat checks passed.
+core_effects       Core combat / 96 paired cases, stack and boundaries / failures = 0
+cores              Core catalog 48 / progression, nudge, credit and replay failures = 0
+encounters         Regional encounters 72/72, enemies 77/77, bosses 18, elites 18 / failures = 0
+enemy_effects      Enemy effects 77/77 / failures = 0
+fate               15 Fate Stones / 30 cases plus claims, deadlines, saves / failures = 0
+form_effects       215 form encounters and full simulations, 120 cooldowns / failures = 0
+formation          Formation checks passed.
+imprints           Imprint levels 155/155 / failures = 0
+item_effects       Combat failures = 0
+lodge              Lodge / 73 scores / 15 heirlooms / 90 openings / failures = 0
+long_watch         Long Watch / failures = 0
+mastery            Mastery skill checks passed.
+mixed              Masteries 86/86, mixed-party victories 12/12, migration, replacement and replay / failures = 0
+motion             Motion / 215 allies, 77 foes, feedback, boss, two replays / failures = 0
+promotion          Promotion checks passed.
+reel               Reel test failures = 0
+road               Exit 0, silent on success
+roster             215 forms, 120 timed / 86 mastery paths / 43 families rolled / failures = 0
+shop               63 item transaction and inventory checks / failures = 0
+solo               Solo starts, restarts, legacy team and wave 1 / failures = 0
+trait_flow         Traits / 215 forms / planning, damage, saves and caps / failures = 0
+traits             Preview 31 profiles / 119 trait values / failures = 0
+upgrades           Preview audit 131 levels / failures = 0
+wave               Wave checks passed.
+
+Compared against before-motion.tar.gz
+72 regional records and 60 Long Watch wave summaries matched.
+
+Rendered Godot windows, isolated profiles
+Spell effects / [6, 1, 5, 2, 0, 3, 4] / outcome 1 / ticks 305
+Motion window / 551 frames / [0, 3, 2, 5, 1, 4] / captures { "ring": 21, "warning": 26, "guard": 50, "volley": 50, "blast": 50, "heal": 60, "fall": 111, "cast": 44, "burn": 128, "quiet": 26 } / focus pauses 0 / failures = 0
+Lodge window / fresh / renown 2 / focus pauses 0 / failures = 0
+Fixed-party window 12/12 / failures = 0
+Window wins 60/60 bosses 18/18 focus pauses 0 / failures = 0
+Long Watch finished at 640 x 360, fixed-fps 10, GL Compatibility, dummy audio.
+Earlier desktop attempts stopped without a final result. Cause unknown.
+
+Separate headless input runs, screenshot steps omitted in temporary copies
+lodge      Lodge window / fresh / renown 2 / focus pauses 0 / failures = 0
+mixed      Fixed-party window 12/12 / failures = 0
+long       Window wins 60/60 bosses 18/18 focus pauses 0 / failures = 0
+complete   Lodge window / completion / renown 72 / focus pauses 0 / failures = 0
+arena      Window test failures = 0
+All 63 cards bought, equipped, maxed and sold
+shop       Window test failures = 0
+Browsed 215 profiles
+roster     Window test failures = 0
+traits     Traits window / 31 profiles / 119 values / both promotions / absorption / undo / battle / reload / focus pauses 0 / failures = 0
+enemies    Inspected 77 profiles, regional boss victories 18/18, focus pauses 0 / failures = 0
+
+macOS reported a system CA lookup error in sandboxed headless sessions.
+No network services were needed. No other errors in the passing test logs.
+
+Rendered Long Watch campaign log
+Wave 1 / 479 ticks / 1 standing / frame 98 / focus losses 0
+Wave 2 / 253 ticks / 2 standing / frame 150 / focus losses 0
+Wave 3 / 157 ticks / 3 standing / frame 200 / focus losses 0
+Wave 4 / 194 ticks / 4 standing / frame 250 / focus losses 0
+Wave 5 / 159 ticks / 5 standing / frame 293 / focus losses 0
+Wave 6 / 175 ticks / 5 standing / frame 333 / focus losses 0
+Wave 7 / 180 ticks / 6 standing / frame 384 / focus losses 0
+Wave 8 / 203 ticks / 6 standing / frame 424 / focus losses 0
+Wave 9 / 187 ticks / 7 standing / frame 477 / focus losses 0
+Wave 10 / 226 ticks / 7 standing / frame 526 / focus losses 0
+Wave 11 / 196 ticks / 7 standing / frame 574 / focus losses 0
+Wave 12 / 187 ticks / 7 standing / frame 616 / focus losses 0
+Wave 13 / 202 ticks / 7 standing / frame 661 / focus losses 0
+Wave 14 / 189 ticks / 7 standing / frame 703 / focus losses 0
+Wave 15 / 240 ticks / 7 standing / frame 754 / focus losses 0
+Wave 16 / 181 ticks / 7 standing / frame 793 / focus losses 0
+Wave 17 / 244 ticks / 7 standing / frame 843 / focus losses 0
+Wave 18 / 184 ticks / 7 standing / frame 883 / focus losses 0
+Wave 19 / 241 ticks / 7 standing / frame 932 / focus losses 0
+Wave 20 / 271 ticks / 7 standing / frame 986 / focus losses 0
+Wave 21 / 245 ticks / 7 standing / frame 1036 / focus losses 0
+Wave 22 / 210 ticks / 7 standing / frame 1080 / focus losses 0
+Wave 23 / 240 ticks / 7 standing / frame 1129 / focus losses 0
+Wave 24 / 183 ticks / 7 standing / frame 1168 / focus losses 0
+Wave 25 / 260 ticks / 7 standing / frame 1220 / focus losses 0
+Wave 26 / 257 ticks / 7 standing / frame 1272 / focus losses 0
+Wave 27 / 240 ticks / 7 standing / frame 1321 / focus losses 0
+Wave 28 / 239 ticks / 7 standing / frame 1370 / focus losses 0
+Wave 29 / 260 ticks / 7 standing / frame 1422 / focus losses 0
+Wave 30 / 294 ticks / 7 standing / frame 1480 / focus losses 0
+Wave 31 / 240 ticks / 7 standing / frame 1540 / focus losses 0
+Wave 32 / 197 ticks / 7 standing / frame 1582 / focus losses 0
+Wave 33 / 261 ticks / 7 standing / frame 1634 / focus losses 0
+Wave 34 / 228 ticks / 7 standing / frame 1681 / focus losses 0
+Wave 35 / 257 ticks / 7 standing / frame 1733 / focus losses 0
+Wave 36 / 240 ticks / 7 standing / frame 1782 / focus losses 0
+Wave 37 / 266 ticks / 7 standing / frame 1835 / focus losses 0
+Wave 38 / 277 ticks / 7 standing / frame 1890 / focus losses 0
+Wave 39 / 280 ticks / 7 standing / frame 1946 / focus losses 0
+Wave 40 / 408 ticks / 7 standing / frame 2026 / focus losses 0
+Wave 41 / 213 ticks / 7 standing / frame 2070 / focus losses 0
+Wave 42 / 205 ticks / 7 standing / frame 2113 / focus losses 0
+Wave 43 / 241 ticks / 7 standing / frame 2162 / focus losses 0
+Wave 44 / 189 ticks / 7 standing / frame 2202 / focus losses 0
+Wave 45 / 262 ticks / 7 standing / frame 2255 / focus losses 0
+Wave 46 / 271 ticks / 7 standing / frame 2309 / focus losses 0
+Wave 47 / 290 ticks / 7 standing / frame 2366 / focus losses 0
+Wave 48 / 314 ticks / 7 standing / frame 2427 / focus losses 0
+Wave 49 / 308 ticks / 7 standing / frame 2487 / focus losses 0
+Wave 50 / 449 ticks / 7 standing / frame 2571 / focus losses 0
+Wave 51 / 246 ticks / 7 standing / frame 2616 / focus losses 0
+Wave 52 / 297 ticks / 7 standing / frame 2669 / focus losses 0
+Wave 53 / 316 ticks / 7 standing / frame 2726 / focus losses 0
+Wave 54 / 255 ticks / 7 standing / frame 2772 / focus losses 0
+Wave 55 / 317 ticks / 7 standing / frame 2829 / focus losses 0
+Wave 56 / 356 ticks / 7 standing / frame 2892 / focus losses 0
+Wave 57 / 396 ticks / 7 standing / frame 2962 / focus losses 0
+Wave 58 / 350 ticks / 7 standing / frame 3024 / focus losses 0
+Wave 59 / 402 ticks / 7 standing / frame 3095 / focus losses 0
+Wave 60 / 509 ticks / 6 standing / frame 3187 / focus losses 0
+Window wins 60/60 bosses 18/18 focus pauses 0 / failures = 0

@@ -1,0 +1,64 @@
+id,item,shelf,rarity,kind,marks,tag,stat,levels,value_1,effect_1,value_2,effect_2,value_3,effect_3,x,y,width,height,reference_position,reference_theme
+1,Jay Feather,Field,Common,Battle,3,Bow,Reach,3,1,Bow reach +1 in each direction.,2,Bow reach +2 in each direction.,3,Bow reach +3 in each direction.,0,0,16,16,5,projectile coverage
+2,Brass Bell,Field,Rare,Battle,7,Column,Ring time,1,2s,Extend the ring on this column by 2s.,,,,,16,0,16,16,50,range support
+3,Leaf Guard,Field,Common,Battle,2,Gate,Blocked,3,1,Absorb 1 gate damage once. Single use.,2,Absorb 2 gate damage once. Single use.,3,Absorb 3 gate damage once. Single use.,32,0,16,16,2,opening shield
+4,Rose Tonic,Field,Uncommon,Battle,4,Planning,Hearts,2,1,Heal the gate by 1 in planning. Single use.,2,Heal the gate by 2 in planning. Single use.,,,48,0,16,16,25,camp recovery
+5,Field Notes,Field,Common,Battle,2,Mark,Damage,3,10%,First hit each wave marks for +10% damage for 3s.,14%,First hit each wave marks for +14% damage for 3s.,18%,First hit each wave marks for +18% damage for 3s.,64,0,16,16,9,early advantage
+6,Split Shaft,Workshop,Uncommon,Battle,4,Pierce,Points,2,10,Add 10 points to secondary hit percentages.,16,Add 16 points to secondary hit percentages.,,,80,0,16,16,35,extra target
+7,Stone File,Workshop,Common,Battle,3,Armor,Pierce,3,15,Ignore 15 armor points on each hit.,18,Ignore 18 armor points on each hit.,21,Ignore 21 armor points on each hit.,96,0,16,16,15,armor wound
+8,River Glass,Workshop,Uncommon,Battle,4,Slow,Duration,2,1s,Slows from this post last 1s longer.,1.5s,Slows from this post last 1.5s longer.,,,112,0,16,16,26,gate control
+9,Short Fuse,Workshop,Uncommon,Battle,5,Attack,Bonus hit,2,6,Every fourth basic hit adds 6 before armor.,10,Every fourth basic hit adds 10 before armor.,,,128,0,16,16,39,periodic attack
+10,Signal Flag,Workshop,Common,Battle,3,Column,Speed,3,25%,Gain 25% attack speed while the column rings.,32%,Gain 32% attack speed while the column rings.,40%,Gain 40% attack speed while the column rings.,0,16,16,16,13,pursuit speed
+11,Brass Compass,Archive,Uncommon,Battle,4,Targeting,Target count,2,1,Aim at the fastest foe in reach.,2,Aim at the two fastest foes. Second takes 40%.,,,16,16,16,16,28,target selection
+12,Gate Key,Archive,Uncommon,Battle,4,Defense,Damage,2,30%,Deal +30% damage beyond tile 9.,42%,Deal +42% damage beyond tile 9.,,,32,16,16,16,34,defense line
+13,Ash Seal,Archive,Uncommon,Battle,5,Burn,Per tick,2,2,Each burn tick deals 2 extra damage.,4,Each burn tick deals 4 extra damage.,,,48,16,16,16,40,fire control
+14,Stillwater Ink,Archive,Uncommon,Battle,4,Control,Damage,2,20%,Deal +20% damage to slowed enemies.,28%,Deal +28% damage to slowed enemies.,,,64,16,16,16,37,indirect damage
+15,Dawn Lens,Archive,Rare,Battle,6,Opening,Repeats,1,1,Repeat the first hit once if the foe lives.,,,,,80,16,16,16,49,bonus strike
+16,Bark Glove,Field,Common,Battle,2,Attack,Damage,3,7%,Basic hits deal +7% damage before armor.,10%,Basic hits deal +10% damage before armor.,13%,Basic hits deal +13% damage before armor.,96,16,16,16,1,basic attack
+17,Honey Drop,Field,Common,Battle,2,Gate,Threshold,3,2,Heal 1 after a clear at 2 hearts or less. Spent.,3,Heal 1 after a clear at 3 hearts or less. Spent.,4,Heal 1 after a clear at 4 hearts or less. Spent.,112,16,16,16,3,emergency recovery
+18,Shell Brooch,Field,Common,Battle,2,Gate,Speed,3,12%,Gain 12% speed for 5s after a heart is lost.,18%,Gain 18% speed for 5s after a heart is lost.,24%,Gain 24% speed for 5s after a heart is lost.,128,16,16,16,4,shield transfer
+19,Fern Vest,Field,Common,Battle,2,West post,Break,3,6,West post hits break 6 armor for 2s.,9,West post hits break 9 armor for 2s.,12,West post hits break 12 armor for 2s.,0,32,16,16,6,front protection
+20,Moss Hood,Field,Common,Battle,2,Burrows,Reveal,3,2s,First burrow on this road stays visible for 2s.,3s,First burrow on this road stays visible for 3s.,4s,First burrow on this road stays visible for 4s.,16,32,16,16,7,ranged defense
+21,Cinder Cap,Field,Common,Battle,2,Burn,Transfer,3,40%,On kill pass 40% of leftover burn to the next foe.,60%,On kill pass 60% of leftover burn to the next foe.,80%,On kill pass 80% of leftover burn to the next foe.,32,32,16,16,8,damage over time transfer
+22,Root Loop,Field,Common,Battle,2,Control,Root,3,0.5s,Root each runner for 0.5s on first contact.,0.8s,Root each runner for 0.8s on first contact.,1s,Root each runner for 1s on first contact.,48,32,16,16,10,root on contact
+23,Acorn Cairn,Field,Common,Battle,2,Crowds,Slow,3,18%,At 4+ foes slow the last by 18% for 3s. Once a wave.,24%,At 4+ foes slow the last by 24% for 3s. Once a wave.,30%,At 4+ foes slow the last by 30% for 3s. Once a wave.,64,32,16,16,11,crowd delay
+24,Swift Scarf,Field,Common,Battle,2,Gate,Reach,3,1,At 4 gate hearts or less gain 1 reach.,2,At 4 gate hearts or less gain 2 reach.,3,At 4 gate hearts or less gain 3 reach.,80,32,16,16,12,last chance
+25,Briar Bud,Field,Common,Battle,3,Counter,Damage,3,25%,After a foe heals the next hit gains 25% damage.,35%,After a foe heals the next hit gains 35% damage.,45%,After a foe heals the next hit gains 45% damage.,96,32,16,16,14,counterattack
+26,Nest Helm,Field,Uncommon,Battle,4,Rescue,Speed,2,24%,First escape boosts road attack speed by 24% for 6s.,36%,First escape boosts road attack speed by 36% for 6s.,,,112,32,16,16,27,escape insurance
+27,Lone Acorn,Field,Uncommon,Battle,4,Solo post,Damage,2,18%,Deal +18% damage when alone on this road.,26%,Deal +26% damage when alone on this road.,,,128,32,16,16,29,small formations
+28,Orchard Cup,Field,Rare,Battle,7,Gate,Banked,1,2,Store up to 2 excess healing as gate shields.,,,,,0,48,16,16,45,excess healing
+29,Owl Totem,Field,Rare,Battle,7,East post,Pulse,1,75%,Every 3s hit foes past tile 9 for 75% of base hit.,,,,,16,48,16,16,46,gate pulse
+30,Foxfire Heart,Field,Legendary,Battle,9,Attack,Damage,1,45%,Basic hits gain 45% damage but lose 1 reach.,,,,,32,48,16,16,55,glass cannon
+31,Forager Pack,Field,Legendary,Battle,10,Planning,Echoes,1,2,Copy the first 2 Common pouch items at level 1.,,,,,48,48,16,16,56,borrowed gear
+32,Lime Pouch,Workshop,Common,Battle,2,Control,Break,3,8,Break 8 armor for 3s on slowed foes.,11,Break 11 armor for 3s on slowed foes.,14,Break 14 armor for 3s on slowed foes.,64,48,16,16,16,terrain control
+33,Clay Plate,Workshop,Common,Battle,2,Middle post,Damage,3,9%,Middle posts deal +9% to armored foes.,13%,Middle posts deal +13% to armored foes.,17%,Middle posts deal +17% to armored foes.,80,48,16,16,17,terrain defense
+34,Magnet Clogs,Workshop,Common,Battle,3,Control,Duration,3,0.2s,Roots from this post last 0.2s longer.,0.3s,Roots from this post last 0.3s longer.,0.4s,Roots from this post last 0.4s longer.,96,48,16,16,18,position control
+35,Skipping Flint,Workshop,Uncommon,Battle,4,Overkill,Transfer,2,45%,Send 45% of excess killing damage to the next foe.,65%,Send 65% of excess killing damage to the next foe.,,,112,48,16,16,30,excess damage
+36,Yew String,Workshop,Uncommon,Battle,5,Bow,Damage,2,38%,Bow hits gain 38% damage but lose 20% speed.,52%,Bow hits gain 52% damage but lose 20% speed.,,,128,48,16,16,31,heavy draw
+37,Crest Pennant,Workshop,Uncommon,Battle,4,Focus,Mark,2,14%,Every 6s mark the leader for +14% damage for 3s.,21%,Every 6s mark the leader for +21% damage for 3s.,,,0,64,16,16,32,team focus
+38,Clock Rune,Workshop,Uncommon,Battle,5,Timed skill,Cooldown,2,18%,Cut cooldown by 18% but lose 10% hit damage.,26%,Cut cooldown by 26% but lose 10% hit damage.,,,16,64,16,16,33,cast speed
+39,Twin Flare,Workshop,Uncommon,Battle,5,Assist,Ally hit,2,65%,On kill a column ally fires for 65% hit. 4s cooldown.,90%,On kill a column ally fires for 90% hit. 4s cooldown.,,,32,64,16,16,36,follow-up attack
+40,Thorn Targe,Workshop,Uncommon,Battle,4,Healing,Reduction,2,35%,Reduce enemy healing by 35% for 3s on hit.,55%,Reduce enemy healing by 55% for 3s on hit.,,,48,64,16,16,38,healing reduction
+41,Wind Blade,Workshop,Uncommon,Battle,5,Reach,Damage,2,85%,If idle for 3s hit a distant foe for 85% base damage.,120%,If idle for 3s hit a distant foe for 120% base damage.,,,64,64,16,16,42,out-of-range hit
+42,Mole Spade,Workshop,Rare,Battle,7,Ambush,Damage,1,90%,First hit on a revealed burrow deals +90% damage.,,,,,80,64,16,16,47,ambush
+43,Stag Visor,Workshop,Rare,Battle,7,Hunt,Damage,1,28%,Favor the highest max HP foe. Deal +28% to it.,,,,,96,64,16,16,51,priority hunt
+44,Piper Reed,Workshop,Rare,Battle,6,Silence,Duration,1,4s,First hit on each healer stops its heals for 4s.,,,,,112,64,16,16,53,control resistance
+45,Kin Chain,Workshop,Legendary,Battle,9,Team,Per class,1,7%,Each class hitting a foe adds 7% damage up to 28%.,,,,,128,64,16,16,57,mixed classes
+46,Granite Cub,Workshop,Legendary,Battle,10,Gate,Power,1,110%,Gate heals charge a 110% pulse for the next wave.,,,,,0,80,16,16,58,healing synergy
+47,Elk Saddle,Workshop,Legendary,Battle,9,Momentum,Speed,1,35%,Gain 35% speed and 1 reach until the first escape.,,,,,16,80,16,16,60,movement bonus
+48,Ward Primer,Archive,Common,Training,3,Ward,Break,3,4,Ward hits break 4 extra armor for 3s.,7,Ward hits break 7 extra armor for 3s.,10,Ward hits break 10 extra armor for 3s.,32,80,16,16,19,defender training
+49,Flight Charts,Archive,Common,Training,3,Bow,Speed,3,6%,Bow attacks gain 6% speed.,10%,Bow attacks gain 10% speed.,14%,Bow attacks gain 14% speed.,48,80,16,16,20,archery training
+50,Pike Ledger,Archive,Common,Training,3,Pike,Damage,3,8%,Pike deals +8% damage against runners.,12%,Pike deals +12% damage against runners.,16%,Pike deals +16% damage against runners.,64,80,16,16,21,spear training
+51,Ember Pages,Archive,Common,Training,3,Spark,Damage,3,6%,Spark gains 6% hit damage and +1 per burn tick.,9%,Spark gains 9% hit damage and +1 per burn tick.,12%,Spark gains 12% hit damage and +1 per burn tick.,80,80,16,16,22,caster training
+52,Tide Atlas,Archive,Common,Training,3,Tide,Duration,3,0.4s,Tide slows last 0.4s longer and gain 3 points.,0.6s,Tide slows last 0.6s longer and gain 3 points.,0.8s,Tide slows last 0.8s longer and gain 3 points.,96,80,16,16,23,mobility training
+53,Chime Scroll,Archive,Common,Training,3,Bell,Speed,3,5%,Bell gives other column allies 5% attack speed.,8%,Bell gives other column allies 8% attack speed.,11%,Bell gives other column allies 11% attack speed.,112,80,16,16,24,damage training
+54,Stone Codex,Archive,Uncommon,Training,4,Ward,Pierce,2,20,Ward ignores 20 armor for 6s after first contact.,30,Ward ignores 30 armor for 6s after first contact.,,,128,80,16,16,43,opening defense
+55,Volley Folio,Archive,Uncommon,Training,4,Bow,Speed,2,60%,Bow gains 60% speed for 3s then rests 1s. Repeat.,85%,Bow gains 85% speed for 3s then rests 1s. Repeat.,,,0,96,16,16,44,burst archery
+56,Night Pact,Archive,Uncommon,Battle,5,Timed skill,Refund,2,35%,First skill refunds 35% cooldown. Next hit is halved.,50%,First skill refunds 50% cooldown. Next hit is halved.,,,16,96,16,16,41,skill acceleration
+57,Sand Dial,Archive,Rare,Battle,7,Timed skill,Refund,1,32%,Skill kills refund 32% cooldown. Once per 8s.,,,,,32,96,16,16,48,skill refund
+58,Pearl Pear,Archive,Rare,Battle,6,Burrows,Reveal,1,5s,Reveal this road for 5s when a burrow hides. 8s gap.,,,,,48,96,16,16,52,cleanse
+59,Dusk Cowl,Archive,Rare,Battle,7,Roads,Duration,1,5s,On road clear cover adjacent roads for 5s.,,,,,64,96,16,16,54,cross-road support
+60,Echo Stamp,Archive,Legendary,Battle,10,Timed skill,Cooldown,1,9s,Enemy healing repeats your last skill. 9s cooldown.,,,,,80,96,16,16,59,reactive cast
+61,Bog Scepter,Archive,Legendary,Battle,9,Control,Root,1,1.5s,Timed casts root 3 foes for 1.5s. Once per 7s.,,,,,96,96,16,16,61,area root
+62,Pod Aegis,Archive,Legendary,Battle,8,Splitters,Damage,1,130%,On a split hit both fragments for 130% of base hit.,,,,,112,96,16,16,62,on-death damage
+63,Waystar,Archive,Legendary,Battle,10,Roads,Damage,1,32%,Deal +32% across roads. Rings grant +1 reach.,,,,,128,96,16,16,63,cross-road damage

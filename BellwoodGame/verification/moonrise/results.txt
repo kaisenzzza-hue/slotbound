@@ -1,0 +1,69 @@
+Godot 4.8 source project, isolated profiles. Native 640 x 360 canvas.
+
+title-boot
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+
+entry_head
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Entry / two modes, three difficulties, save previews and replay / failures = 0
+
+proof
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+moonrise wave 1 /  / WARD READY / DRAG TO MOVE
+highlight wave 1 /  / WARD READY / DRAG TO MOVE
+moonrise_return wave 1 /  / WARD READY / DRAG TO MOVE
+Moonrise / (640, 360) / failures = 0
+
+movie
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+moonrise wave 1 /  / WARD READY / DRAG TO MOVE
+Recorded 288 title frames
+highlight wave 1 /  / WARD READY / DRAG TO MOVE
+moonrise_return wave 1 /  / WARD READY / DRAG TO MOVE
+Moonrise / (1280, 720) / failures = 0
+
+navigation
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+first_title wave 1 /  / WARD READY / DRAG TO MOVE
+settings wave 1 / settings / WARD READY / DRAG TO MOVE
+lesson wave 1 /  / WARD READY / DRAG TO MOVE
+lesson_move wave 1 /  / WARD READY / DRAG TO MOVE
+lesson_absorb wave 1 /  / FORMATION UPDATED
+lesson_choice wave 1 / combine / INHERITED DOUBLE NOCK I
+lesson_trait wave 1 / traits / INHERITED DOUBLE NOCK I
+lesson_shop wave 1 / shop / PROMOTED TO CADENCE
+lesson_end wave 1 / finished / EQUIPPED ON U01
+campaigns wave 1 / new / WARD READY / DRAG TO MOVE
+story_start wave 1 /  / WARD READY / STORY
+pause wave 1 / pause / WARD READY / STORY
+confirm wave 1 / confirm / WARD READY / DRAG TO MOVE
+return_title wave 1 /  / WARD READY / DRAG TO MOVE
+saves wave 1 / continue / WARD READY / DRAG TO MOVE
+story_report wave 1 / report / RUN RESTORED
+details wave 1 / details / RUN RESTORED
+Entry window / tutorial, both slots, pause, options, resume, results / failures = 0
+
+GIF from native game frames
+width=640
+height=360
+duration=12.000000
+nb_frames=288
+Final native-size repeat and isolated save previews
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Entry / two modes, three difficulties, save previews and replay / failures = 0
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+moonrise wave 1 /  / WARD READY / DRAG TO MOVE
+highlight wave 1 /  / WARD READY / DRAG TO MOVE
+moonrise_return wave 1 /  / WARD READY / DRAG TO MOVE
+Moonrise / (640, 360) / failures = 0

@@ -1,0 +1,66 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Wave 1 / 479 ticks / 1 standing / frame 99 / focus losses 1
+Wave 2 / 226 ticks / 2 standing / frame 147 / focus losses 1
+Wave 3 / 165 ticks / 3 standing / frame 198 / focus losses 1
+Wave 4 / 199 ticks / 4 standing / frame 249 / focus losses 1
+Wave 5 / 159 ticks / 5 standing / frame 292 / focus losses 1
+Wave 6 / 150 ticks / 5 standing / frame 328 / focus losses 1
+Wave 7 / 180 ticks / 6 standing / frame 379 / focus losses 1
+Wave 8 / 203 ticks / 6 standing / frame 419 / focus losses 1
+Wave 9 / 180 ticks / 7 standing / frame 471 / focus losses 1
+Wave 10 / 216 ticks / 7 standing / frame 518 / focus losses 1
+Wave 11 / 189 ticks / 7 standing / frame 566 / focus losses 1
+Wave 12 / 187 ticks / 7 standing / frame 608 / focus losses 1
+Wave 13 / 193 ticks / 7 standing / frame 651 / focus losses 1
+Wave 14 / 182 ticks / 7 standing / frame 692 / focus losses 1
+Wave 15 / 240 ticks / 7 standing / frame 743 / focus losses 1
+Wave 16 / 187 ticks / 7 standing / frame 783 / focus losses 1
+Wave 17 / 246 ticks / 7 standing / frame 833 / focus losses 1
+Wave 18 / 191 ticks / 7 standing / frame 874 / focus losses 1
+Wave 19 / 247 ticks / 7 standing / frame 924 / focus losses 1
+Wave 20 / 299 ticks / 7 standing / frame 983 / focus losses 1
+Wave 21 / 242 ticks / 7 standing / frame 1034 / focus losses 1
+Wave 22 / 200 ticks / 7 standing / frame 1076 / focus losses 1
+Wave 23 / 240 ticks / 7 standing / frame 1125 / focus losses 1
+Wave 24 / 191 ticks / 7 standing / frame 1166 / focus losses 1
+Wave 25 / 260 ticks / 7 standing / frame 1218 / focus losses 1
+Wave 26 / 259 ticks / 7 standing / frame 1270 / focus losses 1
+Wave 27 / 245 ticks / 7 standing / frame 1320 / focus losses 1
+Wave 28 / 239 ticks / 7 standing / frame 1369 / focus losses 1
+Wave 29 / 267 ticks / 7 standing / frame 1422 / focus losses 1
+Wave 30 / 274 ticks / 7 standing / frame 1477 / focus losses 1
+Wave 31 / 244 ticks / 7 standing / frame 1540 / focus losses 1
+Wave 32 / 184 ticks / 7 standing / frame 1580 / focus losses 1
+Wave 33 / 262 ticks / 7 standing / frame 1633 / focus losses 1
+Wave 34 / 213 ticks / 7 standing / frame 1677 / focus losses 1
+Wave 35 / 263 ticks / 7 standing / frame 1730 / focus losses 1
+Focus lost on wave 36 at tick 63
+Verified focus pause and resumed wave 36
+Wave 36 / 241 ticks / 7 standing / frame 1785 / focus losses 2
+Wave 37 / 259 ticks / 7 standing / frame 1837 / focus losses 2
+Wave 38 / 254 ticks / 7 standing / frame 1888 / focus losses 2
+Wave 39 / 272 ticks / 7 standing / frame 1942 / focus losses 2
+Wave 40 / 369 ticks / 7 standing / frame 2015 / focus losses 2
+Wave 41 / 210 ticks / 7 standing / frame 2061 / focus losses 2
+Wave 42 / 210 ticks / 7 standing / frame 2105 / focus losses 2
+Wave 43 / 229 ticks / 7 standing / frame 2152 / focus losses 2
+Wave 44 / 193 ticks / 7 standing / frame 2193 / focus losses 2
+Wave 45 / 244 ticks / 7 standing / frame 2243 / focus losses 2
+Wave 46 / 247 ticks / 7 standing / frame 2293 / focus losses 2
+Wave 47 / 280 ticks / 7 standing / frame 2349 / focus losses 2
+Wave 48 / 295 ticks / 7 standing / frame 2407 / focus losses 2
+Wave 49 / 282 ticks / 7 standing / frame 2463 / focus losses 2
+Wave 50 / 367 ticks / 7 standing / frame 2533 / focus losses 2
+Wave 51 / 219 ticks / 7 standing / frame 2575 / focus losses 2
+Wave 52 / 235 ticks / 7 standing / frame 2618 / focus losses 2
+Wave 53 / 294 ticks / 7 standing / frame 2671 / focus losses 2
+Wave 54 / 226 ticks / 7 standing / frame 2713 / focus losses 2
+Wave 55 / 297 ticks / 7 standing / frame 2766 / focus losses 2
+Wave 56 / 321 ticks / 7 standing / frame 2823 / focus losses 2
+Wave 57 / 333 ticks / 7 standing / frame 2882 / focus losses 2
+Wave 58 / 319 ticks / 7 standing / frame 2939 / focus losses 2
+Wave 59 / 364 ticks / 7 standing / frame 3004 / focus losses 2
+Wave 60 / 444 ticks / 7 standing / frame 3085 / focus losses 2
+Window wins 60/60 bosses 18/18 focus pauses 1 / failures = 0

@@ -1,0 +1,38 @@
+Godot 4.8 · Watch Lodge · headless suite summaries
+arena_skills   Arena support, targeting and imprints failures = 0
+arena   Arena failures = 0
+combat   Automatic combat checks passed.
+core_effects   Core combat / 96 paired cases, stack and boundaries / failures = 0
+cores   Core catalog 48 / progression, nudge, credit and replay failures = 0
+encounters   Regional encounters 72/72, enemies 77/77, bosses 18, elites 18 / failures = 0
+enemy_effects   Enemy effects 77/77 / failures = 0
+fate   15 Fate Stones / 30 cases plus claims, deadlines, saves / failures = 0
+form_effects   215 form encounters and full simulations, 120 cooldowns / failures = 0
+formation   Formation checks passed.
+imprints   Imprint levels 155/155 / failures = 0
+item_effects   Combat failures = 0
+lodge   Lodge / 73 scores / 15 heirlooms / 90 openings / failures = 0
+long_watch   Long Watch / failures = 0
+mastery   Mastery skill checks passed.
+mixed   Masteries 86/86, mixed-party victories 12/12, migration, replacement and replay / failures = 0
+promotion   Promotion checks passed.
+reel   Reel test failures = 0
+road   exit 0 (silent on success)
+roster   215 forms, 120 timed / 86 mastery paths / 43 families rolled / failures = 0
+shop   63 item transaction and inventory checks / failures = 0
+solo   Solo starts, restarts, legacy team and wave 1 / failures = 0
+trait_flow   Traits / 215 forms / planning, damage, saves and caps / failures = 0
+traits   Preview 31 profiles / 119 trait values / failures = 0
+upgrades   Preview audit 131 levels / failures = 0
+wave   Wave checks passed.
+
+Godot 4.8 · window tests in isolated profiles
+finalcampaign-lodge   Lodge window / fresh / renown 2 / focus pauses 0 / failures = 0
+finalcampaign-mixed   Fixed-party window 12/12 / failures = 0
+finalcampaign-long   Window wins 60/60 bosses 18/18 focus pauses 0 / failures = 0
+finalcampaign-complete   Lodge window / completion / renown 72 / focus pauses 0 / failures = 0
+extra-shop   Window test failures = 0
+extra-arena   Window test failures = 0
+roster2-roster   Window test failures = 0
+extra-traits   Traits window / 31 profiles / 119 values / both promotions / absorption / undo / battle / reload / focus pauses 0 / failures = 0
+extra-enemies   Inspected 77 profiles, regional boss victories 18/18, focus pauses 0 / failures = 0

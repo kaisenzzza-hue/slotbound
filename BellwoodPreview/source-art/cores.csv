@@ -1,0 +1,49 @@
+id,core,family,rarity,stat,trigger,effect,eligible_posts,no_match_hint,target_id,x,y,width,height,reference_position
+1,Long Bridge,Road,Common,+1 reach,Toward the gate,West posts reach one tile farther toward the gate.,West posts,Fill a west post,WEST,0,0,24,24,12
+2,Last Crossing,Road,Uncommon,+25% damage,Past tile 9,East posts deal 25% more damage to enemies beyond tile 9.,East posts,Fill an east post,EAST,24,0,24,24,28
+3,Open Channel,Road,Common,+15% speed,Exactly two posts,Both units on a road with exactly two defenders attack 15% faster.,Two units on one road,Put two units on one road,ROAD_PAIR,48,0,24,24,5
+4,Second Echo,Bell,Uncommon,+30% damage,Last 2s of ring,The ringing column deals 30% more damage in the final 2s of the ring.,Ringing posts,Fill the middle column,RING,72,0,24,24,23
+5,Relay,Bell,Rare,2s coverage,After the ring,When a ring ends the next column east covers all roads for 2s. East wraps west.,Posts east of the ring,Fill an east post,RELAY,96,0,24,24,40
+6,Quiet Hour,Bell,Common,+10% damage,Before the ring,All units deal 10% more damage until the first ring of the wave.,All occupied posts,Deploy a unit,ALL,120,0,24,24,1
+7,Mixed Line,Team,Uncommon,+15% damage,Three classes,Three different classes in one column give all three 15% more damage.,Three classes in a column,Mix 3 classes in one column,TRIO,144,0,24,24,20
+8,Apprentices,Team,Uncommon,+25% speed,Mentor in column,Rank 1 units sharing a column with a rank 3 unit attack 25% faster.,Rank 1 under a master,Pair U1 and a column ally,PUPIL,168,0,24,24,26
+9,Cold Front,Team,Common,+15% damage,Slowed target,Non-Tide units deal 15% more damage to slowed targets.,All classes except Tide,Deploy a non-Tide unit,DRY,0,24,24,24,3
+10,Ridge Fire,Road,Common,35% splash,Every fourth hit,On a full road every fourth hit splashes 35% within one tile.,Three units on one road,Fill all posts on a road,FULL_ROAD,24,24,24,24,15
+11,Trail Lantern,Road,Common,3s reveal,Burrow hides,Middle posts reveal burrowers for 3s when they first hide on that road.,Middle posts,Fill a middle post,MIDDLE,48,24,24,24,16
+12,Briar Turn,Road,Common,30% slow,First runner hit,East posts slow each runner by 30% for 2s on their first hit.,East posts,Fill an east post,EAST,72,24,24,24,8
+13,Ford Stone,Road,Common,+12 pierce,Alone on road,A defender alone on its road ignores 12 armor points.,One unit on its road,Leave one unit on a road,SOLO,96,24,24,24,14
+14,Twin Pines,Road,Uncommon,+22% speed,Both ends staffed,West and east posts on the same road attack 22% faster when both are held.,West and east together,Fill both ends of a road,ENDS,120,24,24,24,17
+15,Arch Keeper,Road,Uncommon,+1 reach,Between allies,A middle post flanked by two allies gains one tile of reach both ways.,Flanked middle posts,Fill all posts on a road,BRACKET,144,24,24,24,22
+16,Timber Run,Road,Uncommon,65% pierce,After a defeat,After a kill the next west post hit pierces two trailing foes for 65%.,West posts,Fill a west post,WEST,168,24,24,24,30
+17,Rising Mist,Road,Uncommon,+18% damage,North or south,North and south posts deal 18% more damage to targets below half health.,North and south posts,Use a north or south post,OUTER_ROAD,0,48,24,24,31
+18,Thorn Bend,Road,Rare,1.5s root,Corner posts,Corner posts root the first runner they hit every 5s for 1.5s.,Corners of the formation,Place a unit in a corner,CORNER,24,48,24,24,35
+19,Mill Wheel,Road,Rare,4s sweep,Every 9s,Every 9s the center post gains 2 tiles of reach and covers all roads for 4s.,Center of middle road,Fill the center post,CENTER,48,48,24,24,37
+20,Clover Ford,Road,Rare,+32% damage,Empty middle,West and east posts gain 32% damage if both are held and the middle is empty.,Both ends without middle,Fill ends and clear middle,GAP,72,48,24,24,39
+21,Sun Causeway,Road,Legendary,+40% damage,Every fifth hit,Every fifth hit on a full road gains 40% damage and ignores all armor.,Three units on one road,Fill all posts on a road,FULL_ROAD,96,48,24,24,45
+22,Bramble March,Road,Legendary,120% burst,Once per wave,When four foes share a road the west and middle units each hit four for 120%.,West and middle together,Fill west and middle on a road,FRONT_PAIR,120,48,24,24,48
+23,Double Chime,Bell,Common,45% repeat,First ring hit,Each ringing unit repeats its first hit for 45% of base damage.,Ringing posts,Fill the middle column,RING,144,48,24,24,2
+24,Still Brass,Bell,Common,+12% speed,During the ring,Columns outside the ring gain 12% attack speed until it ends.,Unrung columns,Fill an outer column,OUTSIDE,168,48,24,24,4
+25,Reed Spring,Bell,Common,35% slow,First ring hit,Each ringing unit slows its first target by 35% for 2s.,Ringing posts,Fill the middle column,RING,0,72,24,24,13
+26,Twin Hammers,Bell,Common,+16% damage,Paired ring,If two or more posts ring together they gain 16% damage during the ring.,At least two ringing units,Fill 2 middle column posts,RING_PAIR,24,72,24,24,6
+27,Aftertone,Bell,Uncommon,+26% speed,After the ring,When the ring ends its units attack 26% faster for 4s.,Ringing posts,Fill the middle column,RING,48,72,24,24,21
+28,Torch Song,Bell,Uncommon,5 burn/s,First hit per foe,Each foe first hit by the ringing column burns for 5 damage per second for 3s.,Ringing posts,Fill the middle column,RING,72,72,24,24,24
+29,Roundelay,Bell,Uncommon,+1.5s ring,Full column,A ring on a column with three occupied posts lasts 1.5s longer.,Three ringing units,Fill the middle column,RING_FULL,96,72,24,24,29
+30,Gilt Note,Bell,Uncommon,+20% mark,First hit,Each ringing unit marks its first victim for 20% extra damage for 4s.,Ringing posts,Fill the middle column,RING,120,72,24,24,27
+31,Beacon Wick,Bell,Rare,5s reveal,At ring start,When the bell rings reveal burrows on all three roads for 5s.,Ringing posts,Fill the middle column,RING,144,72,24,24,36
+32,Iron Peal,Bell,Rare,35 armor break,During the ring,Ringing hits break 35 armor for 4s. Repeated hits refresh the break.,Ringing posts,Fill the middle column,RING,168,72,24,24,38
+33,Ash Chorus,Bell,Rare,70% splash,Burning target,During a ring hits on burning foes splash 70% damage within two tiles.,Ringing posts,Fill the middle column,RING,0,96,24,24,42
+34,Shell Choir,Bell,Legendary,3s reprise,After the ring,The chosen column covers all roads again for 3s after a 2s pause.,Ringing posts,Fill the middle column,RING,24,96,24,24,46
+35,Crown Toll,Bell,Legendary,+50% speed,First 4s,For the first 4s of a ring its units gain 50% speed and 20 armor pierce.,Ringing posts,Fill the middle column,RING,48,96,24,24,47
+36,Mirror Bud,Team,Common,+14% speed,Same class pair,Two units of the same class on one road both attack 14% faster.,Class pair in one road,Pair Bows or Wards on a road,REPEAT,72,96,24,24,7
+37,Scout Pact,Team,Common,+8% damage,Rank 1,All deployed rank 1 units deal 8% more basic damage.,Rank 1 units,Deploy any unit except U1,RANK_ONE,96,96,24,24,9
+38,Root School,Team,Common,+10 pierce,With a Ward,Other units on a road with a Ward ignore 10 armor points.,Road allies of a Ward,Pair a Ward and a road ally,NEAR_WARD,120,96,24,24,10
+39,Old Oak,Team,Common,+1 reach,Rank 3,Rank 3 defenders gain one tile of reach in both directions.,Rank 3 units,Deploy U1 from the bench,MASTER,144,96,24,24,11
+40,Seed Circle,Team,Uncommon,+18% speed,With a Tide,Other units in a Tide column attack 18% faster against slowed foes.,Other units in Tide column,Pair Tide and a column ally,RAIN,168,96,24,24,18
+41,Sixth Verse,Team,Uncommon,85% repeat,Every sixth hit,Each unit repeats every sixth basic hit for 85% of base damage.,All occupied posts,Deploy a unit,ALL,0,120,24,24,19
+42,Amber Reserve,Team,Uncommon,+24% damage,Alone in column,A unit alone in its column deals 24% more damage to armored foes.,One unit in its column,Leave one unit in a column,SOLO_COL,24,120,24,24,25
+43,Sporesong,Team,Uncommon,60% transfer,Burning kill,Spark kills transfer 60% of remaining burn to the nearest foe on that road.,Spark posts,Deploy Spark,SPARK,48,120,24,24,32
+44,First Light,Team,Rare,+45% damage,Wave opening,Each unit gains 45% damage and 15 pierce on its first hit of the wave.,All occupied posts,Deploy a unit,ALL,72,120,24,24,33
+45,Forge Pact,Team,Rare,+28% damage,Bow and Pike,Bow and Pike on the same road deal 28% more damage against the same target.,Bow and Pike on a road,Pair Bow and Pike on a road,PAIR_ROLES,96,120,24,24,34
+46,Wick Keeper,Team,Rare,20% repeat,With a Bell,Other units in a Bell column repeat basic hits for 20% damage.,Other units in Bell column,Pair Bell and a column ally,WITH_BELL,120,120,24,24,41
+47,Seed Burst,Team,Rare,90% splash,Third defeat,Every third kill per unit in a full column splashes 90% within two tiles.,Full columns,Fill a column,FULL_COL,144,120,24,24,43
+48,Wild Concord,Team,Legendary,+30% damage,Six classes,With all six classes deployed every unit gains 30% damage and 10 pierce.,All six classes deployed,Deploy all 6 classes,SIX,168,120,24,24,44

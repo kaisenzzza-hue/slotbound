@@ -1,0 +1,586 @@
+Bellwood Watch / Phase 13 / Godot 4.8 / temporary profiles
+Headless / 30 successful exits, standard Godot, no warning or error in final headless logs
+
+head-arena.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Wave 1 / 6 defeated / 5 standing / 9.1s
+Wave 2 / 7 defeated / 5 standing / 6.0s
+Wave 3 / 6 defeated / 5 standing / 6.9s
+Wave 4 / 5 defeated / 5 standing / 11.3s
+Wave 5 / 12 defeated / 6 standing / 10.2s
+Wave 6 / 11 defeated / 6 standing / 10.1s
+Wave 7 / 12 defeated / 6 standing / 9.1s
+Wave 8 / 6 defeated / 6 standing / 14.1s
+Wave 9 / 12 defeated / 7 standing / 14.7s
+Wave 10 / 15 defeated / 7 standing / 12.4s
+Wave 11 / 15 defeated / 7 standing / 16.1s
+Wave 12 / 16 defeated / 3 standing / 27.5s
+Arena failures = 0
+
+head-arena_skills.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Arena support, targeting and imprints failures = 0
+
+head-arrival.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Field arrivals / 349 checks / failures = 0
+
+head-audio.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Audio / music, regions, 37 cues, combat, limits, mute, config / failures = 0
+
+head-balance.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Balance / 396 formations / 2292 enemy profiles / 215 allies / support, timing, replay / failures = 0
+
+head-collection.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Field guide / 480 records / 50 honors / filters and recovery / failures = 0
+
+head-combat.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Automatic combat checks passed.
+
+head-command.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Command / overflow / recovery / legacy / Pearl / failures = 0
+
+head-core_effects.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Core combat / 96 paired cases, stack and boundaries / failures = 0
+
+head-encounters.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Regional encounters 72/72, enemies 77/77, bosses 18, elites 18 / failures = 0
+
+head-enemy_effects.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Enemy effects 77/77 / failures = 0
+
+head-entry.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Entry / two modes, three difficulties, save previews and replay / failures = 0
+
+head-fate.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+15 Fate Stones / 30 cases plus claims, deadlines, saves / failures = 0
+
+head-form_effects.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+215 form encounters and full simulations, 120 cooldowns / failures = 0
+
+head-formation.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Formation checks passed.
+
+head-imprints.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Imprint levels 155/155 / failures = 0
+
+head-item_effects.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Independent combat level checks = 131 / 131
+Combat failures = 0
+
+head-lodge.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Lodge / 73 scores / 15 heirlooms / 90 openings / failures = 0
+
+head-long_watch.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Difficulty STORY
+Wave 01  16.0s  1 standing  6 down
+Wave 02   7.1s  2 standing  5 down
+Wave 03   4.4s  3 standing  5 down
+Wave 04   6.5s  4 standing  4 down
+Wave 05   5.2s  5 standing  9 down
+Wave 06   5.3s  5 standing  8 down
+Wave 07   6.0s  6 standing  7 down
+Wave 08   6.4s  6 standing  7 down
+Wave 09   6.0s  7 standing  9 down
+Wave 10   7.0s  7 standing  12 down
+Wave 11   6.5s  7 standing  8 down
+Wave 12   6.0s  7 standing  8 down
+Wave 13   6.2s  7 standing  9 down
+Wave 14   6.0s  7 standing  8 down
+Wave 15   8.0s  7 standing  9 down
+Wave 16   6.6s  7 standing  9 down
+Wave 17   8.3s  7 standing  8 down
+Wave 18   6.0s  7 standing  9 down
+Wave 19   8.2s  7 standing  10 down
+Wave 20   9.1s  7 standing  9 down
+Wave 21   8.2s  7 standing  9 down
+Wave 22   7.2s  7 standing  8 down
+Wave 23   8.0s  7 standing  9 down
+Wave 24   6.2s  7 standing  8 down
+Wave 25   8.9s  7 standing  9 down
+Wave 26   8.5s  7 standing  9 down
+Wave 27   8.0s  7 standing  10 down
+Wave 28   7.9s  7 standing  8 down
+Wave 29   8.9s  7 standing  10 down
+Wave 30   9.7s  7 standing  8 down
+Wave 31   8.2s  7 standing  9 down
+Wave 32   6.2s  7 standing  8 down
+Wave 33   9.0s  7 standing  9 down
+Wave 34   7.2s  7 standing  8 down
+Wave 35   8.8s  7 standing  9 down
+Wave 36   8.1s  7 standing  9 down
+Wave 37   8.9s  7 standing  10 down
+Wave 38   8.5s  7 standing  8 down
+Wave 39   9.2s  7 standing  10 down
+Wave 40  11.9s  7 standing  8 down
+Wave 41   6.7s  7 standing  8 down
+Wave 42   7.3s  7 standing  8 down
+Wave 43   8.3s  7 standing  9 down
+Wave 44   6.8s  7 standing  7 down
+Wave 45   8.4s  7 standing  9 down
+Wave 46   8.7s  7 standing  10 down
+Wave 47   9.8s  7 standing  9 down
+Wave 48  10.5s  7 standing  8 down
+Wave 49  10.4s  7 standing  10 down
+Wave 50  12.5s  7 standing  13 down
+Wave 51   7.4s  7 standing  8 down
+Wave 52   7.7s  7 standing  8 down
+Wave 53   9.4s  7 standing  8 down
+Wave 54   7.8s  7 standing  7 down
+Wave 55   9.3s  7 standing  8 down
+Wave 56  10.7s  7 standing  9 down
+Wave 57  12.1s  7 standing  9 down
+Wave 58  11.7s  7 standing  7 down
+Wave 59  12.5s  7 standing  10 down
+Wave 60  15.2s  7 standing  5 down
+Continuous victories 60/60, types 77/77
+Difficulty STANDARD
+Wave 01  16.0s  1 standing  6 down
+Wave 02   7.5s  2 standing  5 down
+Wave 03   5.5s  3 standing  5 down
+Wave 04   7.2s  4 standing  4 down
+Wave 05   5.4s  5 standing  9 down
+Wave 06   5.8s  5 standing  8 down
+Wave 07   6.0s  6 standing  7 down
+Wave 08   7.3s  6 standing  7 down
+Wave 09   6.0s  7 standing  9 down
+Wave 10   7.9s  7 standing  12 down
+Wave 11   6.5s  7 standing  8 down
+Wave 12   6.0s  7 standing  8 down
+Wave 13   6.8s  7 standing  9 down
+Wave 14   6.1s  7 standing  8 down
+Wave 15   8.0s  7 standing  9 down
+Wave 16   7.2s  7 standing  9 down
+Wave 17   8.3s  7 standing  8 down
+Wave 18   7.2s  7 standing  9 down
+Wave 19   8.3s  7 standing  10 down
+Wave 20  10.7s  7 standing  9 down
+Wave 21   8.1s  7 standing  9 down
+Wave 22   7.1s  7 standing  8 down
+Wave 23   8.0s  7 standing  9 down
+Wave 24   6.8s  7 standing  8 down
+Wave 25   9.1s  7 standing  9 down
+Wave 26   9.1s  7 standing  9 down
+Wave 27   8.4s  7 standing  10 down
+Wave 28   9.3s  7 standing  8 down
+Wave 29   9.2s  7 standing  10 down
+Wave 30  10.7s  7 standing  8 down
+Wave 31   8.1s  7 standing  9 down
+Wave 32   6.9s  7 standing  8 down
+Wave 33   8.7s  7 standing  9 down
+Wave 34   8.0s  7 standing  8 down
+Wave 35   9.6s  7 standing  9 down
+Wave 36   8.2s  7 standing  9 down
+Wave 37   9.6s  7 standing  10 down
+Wave 38  10.3s  7 standing  8 down
+Wave 39  10.4s  7 standing  10 down
+Wave 40  13.6s  6 standing  8 down
+Wave 41   7.2s  7 standing  8 down
+Wave 42   7.8s  7 standing  8 down
+Wave 43   8.4s  7 standing  9 down
+Wave 44   7.9s  7 standing  7 down
+Wave 45   9.8s  7 standing  9 down
+Wave 46   9.8s  7 standing  10 down
+Wave 47  11.4s  7 standing  9 down
+Wave 48  11.8s  7 standing  8 down
+Wave 49  10.7s  7 standing  10 down
+Wave 50  14.8s  6 standing  13 down
+Wave 51  10.2s  7 standing  8 down
+Wave 52   9.0s  7 standing  8 down
+Wave 53  11.4s  7 standing  8 down
+Wave 54   9.0s  7 standing  7 down
+Wave 55  11.2s  7 standing  8 down
+Wave 56  12.9s  7 standing  9 down
+Wave 57  13.3s  7 standing  9 down
+Wave 58  12.9s  7 standing  7 down
+Wave 59  15.5s  7 standing  10 down
+Wave 60  16.9s  7 standing  5 down
+Continuous victories 60/60, types 77/77
+Difficulty VETERAN
+Wave 01  16.0s  1 standing  6 down
+Wave 02   7.9s  2 standing  5 down
+Wave 03   5.7s  3 standing  5 down
+Wave 04   8.8s  4 standing  4 down
+Wave 05   5.6s  5 standing  9 down
+Wave 06   6.3s  5 standing  8 down
+Wave 07   6.0s  6 standing  7 down
+Wave 08   8.4s  6 standing  7 down
+Wave 09   6.1s  7 standing  9 down
+Wave 10   9.3s  7 standing  12 down
+Wave 11   6.5s  7 standing  8 down
+Wave 12   6.4s  7 standing  8 down
+Wave 13   6.9s  7 standing  9 down
+Wave 14   6.2s  7 standing  8 down
+Wave 15   8.0s  7 standing  9 down
+Wave 16   7.8s  7 standing  9 down
+Wave 17   8.6s  7 standing  8 down
+Wave 18   7.9s  7 standing  9 down
+Wave 19   8.3s  7 standing  10 down
+Wave 20  11.7s  7 standing  9 down
+Wave 21   8.2s  7 standing  9 down
+Wave 22   7.6s  7 standing  8 down
+Wave 23   8.7s  7 standing  9 down
+Wave 24   7.2s  7 standing  8 down
+Wave 25   9.3s  7 standing  9 down
+Wave 26  10.7s  7 standing  9 down
+Wave 27   9.3s  7 standing  10 down
+Wave 28  10.4s  7 standing  8 down
+Wave 29  10.0s  7 standing  10 down
+Wave 30  12.0s  6 standing  8 down
+Wave 31   8.3s  7 standing  9 down
+Wave 32   7.6s  7 standing  8 down
+Wave 33  10.2s  7 standing  9 down
+Wave 34   8.6s  7 standing  8 down
+Wave 35  11.0s  7 standing  9 down
+Wave 36   9.7s  7 standing  9 down
+Wave 37  11.3s  7 standing  10 down
+Wave 38  12.0s  7 standing  8 down
+Wave 39  11.5s  7 standing  10 down
+Wave 40  17.0s  5 standing  8 down
+Wave 41   8.0s  7 standing  8 down
+Wave 42   9.2s  7 standing  8 down
+Wave 43   9.6s  7 standing  9 down
+Wave 44   8.8s  7 standing  7 down
+Wave 45  11.3s  7 standing  9 down
+Wave 46  11.5s  7 standing  10 down
+Wave 47  13.6s  7 standing  9 down
+Wave 48  13.0s  7 standing  8 down
+Wave 49  12.6s  7 standing  10 down
+Wave 50  19.1s  4 standing  13 down
+Wave 51  10.7s  7 standing  8 down
+Wave 52  10.8s  7 standing  8 down
+Wave 53  12.2s  7 standing  8 down
+Wave 54  11.1s  7 standing  7 down
+Wave 55  12.8s  7 standing  8 down
+Wave 56  15.0s  5 standing  9 down
+Wave 57  16.6s  6 standing  9 down
+Wave 58  15.1s  7 standing  7 down
+Wave 59  18.2s  6 standing  10 down
+Veteran purchases / marks remaining 73
+Wave 60  18.8s  4 standing  5 down
+Continuous victories 60/60, types 77/77
+Long Watch / failures = 0
+
+head-mastery.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Mastery skill checks passed.
+
+head-mixed.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+STORY victories 12/12
+STANDARD victories 12/12
+VETERAN victories 12/12
+Masteries 86/86, mixed-party victories 12/12, migration, replacement and replay / failures = 0
+
+head-motion.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Motion / 215 allies, 77 foes, feedback, boss, two replays / failures = 0
+
+head-polish.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Polish / 215 forms, 155 seals, 48 cores, 131 levels, pointer and keyboard hints / failures = 0
+
+head-promotion.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Promotion checks passed.
+
+head-regions.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Landscapes / six paintings, Classic and 60 route waves / failures = 0
+
+head-road.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+
+head-solo.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Opening wave / 6 defeated / Ward HP 36.5 / tick 483 / paused false
+Solo starts, restarts, legacy team and wave 1 / failures = 0
+
+head-trait_flow.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Traits / 215 forms / planning, damage, saves and caps / failures = 0
+
+head-traits.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Preview 31 profiles / 119 trait values / failures = 0
+
+head-wave.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Wave checks passed.
+Window tests / join13 (1280 x 720), small13 (640 x 360), mixed and Long Watch (640 x 360)
+Includes the first paused attempts and both fresh-profile repeats of each campaign.
+
+join13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+twins wave 2 /  / TWINSEED BOWS / 2 JOINED
+guests_resumed wave 2 /  / RUN RESTORED
+guests_fighting wave 2 /  / RUN RESTORED
+guests_cores wave 3 /  / SOCKETED LONG BRIDGE
+Arrival window / failures = 0
+
+small13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+twins wave 2 /  / TWINSEED BOWS / 2 JOINED
+guests_resumed wave 2 /  / RUN RESTORED
+guests_fighting wave 2 /  / RUN RESTORED
+guests_cores wave 3 /  / SOCKETED LONG BRIDGE
+Arrival window / failures = 0
+
+mixed13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Wave 1 tick 221 paused false outcome 1 modal report defeated 6
+Wave 2 tick 65 paused false outcome 1 modal report defeated 7
+Wave 3 tick 72 paused false outcome 1 modal report defeated 6
+Wave 4 tick 59 paused false outcome 1 modal report defeated 5
+Wave 5 tick 130 paused false outcome 1 modal report defeated 12
+Wave 6 tick 118 paused true outcome 0 modal  defeated 10
+ERROR: Report 6
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/mixed_test.gd:31)
+       [1] _run (res://tests/mixed_window.gd:58)
+ERROR: All twelve battles completed in the window
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/mixed_test.gd:31)
+       [1] _run (res://tests/mixed_window.gd:67)
+Fixed-party window 5/12 / failures = 2
+
+retry13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Focus exited on wave 1 at tick 0
+Wave 1 tick 221 paused false outcome 1 modal report defeated 6
+Wave 2 tick 65 paused false outcome 1 modal report defeated 7
+Wave 3 tick 72 paused false outcome 1 modal report defeated 6
+Wave 4 tick 59 paused false outcome 1 modal report defeated 5
+Wave 5 tick 130 paused false outcome 1 modal report defeated 12
+Wave 6 tick 120 paused false outcome 1 modal report defeated 11
+Wave 7 tick 187 paused false outcome 1 modal report defeated 12
+Wave 8 tick 135 paused false outcome 1 modal report defeated 6
+Wave 9 tick 135 paused false outcome 1 modal report defeated 12
+Wave 10 tick 161 paused false outcome 1 modal report defeated 15
+Wave 11 tick 219 paused false outcome 1 modal report defeated 15
+Wave 12 tick 181 paused false outcome 1 modal report defeated 16
+Fixed-party window 12/12 / failures = 0
+
+second13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Wave 1 tick 221 paused false outcome 1 modal report defeated 6
+Wave 2 tick 65 paused false outcome 1 modal report defeated 7
+Wave 3 tick 72 paused false outcome 1 modal report defeated 6
+Wave 4 tick 59 paused false outcome 1 modal report defeated 5
+Wave 5 tick 130 paused false outcome 1 modal report defeated 12
+Wave 6 tick 120 paused false outcome 1 modal report defeated 11
+Wave 7 tick 187 paused false outcome 1 modal report defeated 12
+Wave 8 tick 135 paused false outcome 1 modal report defeated 6
+Wave 9 tick 135 paused false outcome 1 modal report defeated 12
+Wave 10 tick 161 paused false outcome 1 modal report defeated 15
+Wave 11 tick 219 paused false outcome 1 modal report defeated 15
+Wave 12 tick 181 paused false outcome 1 modal report defeated 16
+Fixed-party window 12/12 / failures = 0
+
+long13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Wave 1 / 479 ticks / 1 standing / frame 99 / focus losses 1
+Wave 2 / 226 ticks / 2 standing / frame 147 / focus losses 1
+Wave 3 / 165 ticks / 3 standing / frame 198 / focus losses 1
+ERROR: Missing ring2 in 
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/long_window.gd:24)
+       [1] _click (res://tests/long_window.gd:51)
+       [2] _fight (res://tests/long_window.gd:189)
+       [3] _click (res://tests/long_window.gd:55)
+       [4] _point (res://tests/long_window.gd:44)
+       [5] _frame (res://tests/long_window.gd:34)
+Window wins 3/60 bosses 0/18 focus pauses 0 / failures = 1
+
+longrepeat13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Wave 1 / 479 ticks / 1 standing / frame 99 / focus losses 1
+Wave 2 / 226 ticks / 2 standing / frame 147 / focus losses 1
+Wave 3 / 165 ticks / 3 standing / frame 198 / focus losses 1
+Wave 4 / 217 ticks / 4 standing / frame 252 / focus losses 1
+Wave 5 / 162 ticks / 5 standing / frame 296 / focus losses 1
+Wave 6 / 173 ticks / 5 standing / frame 336 / focus losses 1
+Wave 7 / 180 ticks / 6 standing / frame 387 / focus losses 1
+Wave 8 / 220 ticks / 6 standing / frame 430 / focus losses 1
+Wave 9 / 180 ticks / 7 standing / frame 482 / focus losses 1
+Wave 10 / 238 ticks / 7 standing / frame 533 / focus losses 1
+Wave 11 / 195 ticks / 7 standing / frame 583 / focus losses 2
+Wave 12 / 181 ticks / 7 standing / frame 624 / focus losses 2
+Wave 13 / 203 ticks / 7 standing / frame 669 / focus losses 2
+Wave 14 / 182 ticks / 7 standing / frame 710 / focus losses 2
+Wave 15 / 240 ticks / 7 standing / frame 761 / focus losses 2
+Wave 16 / 215 ticks / 7 standing / frame 806 / focus losses 2
+Wave 17 / 248 ticks / 7 standing / frame 856 / focus losses 2
+Wave 18 / 217 ticks / 7 standing / frame 901 / focus losses 2
+Wave 19 / 249 ticks / 7 standing / frame 951 / focus losses 2
+Wave 20 / 320 ticks / 7 standing / frame 1013 / focus losses 2
+Wave 21 / 243 ticks / 7 standing / frame 1064 / focus losses 2
+Wave 22 / 212 ticks / 7 standing / frame 1108 / focus losses 2
+Wave 23 / 240 ticks / 7 standing / frame 1157 / focus losses 2
+Wave 24 / 204 ticks / 7 standing / frame 1200 / focus losses 2
+Wave 25 / 272 ticks / 7 standing / frame 1254 / focus losses 2
+Wave 26 / 272 ticks / 7 standing / frame 1308 / focus losses 2
+Wave 27 / 253 ticks / 7 standing / frame 1359 / focus losses 2
+Wave 28 / 278 ticks / 7 standing / frame 1414 / focus losses 2
+Wave 29 / 275 ticks / 7 standing / frame 1469 / focus losses 2
+Wave 30 / 320 ticks / 7 standing / frame 1531 / focus losses 2
+Wave 31 / 244 ticks / 7 standing / frame 1594 / focus losses 2
+Wave 32 / 207 ticks / 7 standing / frame 1637 / focus losses 2
+Wave 33 / 262 ticks / 7 standing / frame 1690 / focus losses 2
+Wave 34 / 240 ticks / 7 standing / frame 1739 / focus losses 2
+Wave 35 / 288 ticks / 7 standing / frame 1796 / focus losses 2
+Wave 36 / 247 ticks / 7 standing / frame 1846 / focus losses 2
+Wave 37 / 288 ticks / 7 standing / frame 1903 / focus losses 2
+Wave 38 / 308 ticks / 7 standing / frame 1963 / focus losses 2
+Wave 39 / 311 ticks / 7 standing / frame 2024 / focus losses 2
+Wave 40 / 407 ticks / 6 standing / frame 2104 / focus losses 2
+Wave 41 / 216 ticks / 7 standing / frame 2151 / focus losses 2
+Wave 42 / 234 ticks / 7 standing / frame 2199 / focus losses 2
+Wave 43 / 251 ticks / 7 standing / frame 2250 / focus losses 2
+Wave 44 / 237 ticks / 7 standing / frame 2298 / focus losses 2
+Wave 45 / 295 ticks / 7 standing / frame 2356 / focus losses 2
+Wave 46 / 295 ticks / 7 standing / frame 2414 / focus losses 2
+Wave 47 / 341 ticks / 7 standing / frame 2480 / focus losses 2
+Wave 48 / 353 ticks / 7 standing / frame 2548 / focus losses 2
+Wave 49 / 321 ticks / 7 standing / frame 2610 / focus losses 2
+Wave 50 / 445 ticks / 6 standing / frame 2693 / focus losses 2
+Wave 51 / 306 ticks / 7 standing / frame 2750 / focus losses 2
+Wave 52 / 271 ticks / 7 standing / frame 2799 / focus losses 2
+Wave 53 / 341 ticks / 7 standing / frame 2860 / focus losses 2
+Wave 54 / 269 ticks / 7 standing / frame 2909 / focus losses 2
+Wave 55 / 335 ticks / 7 standing / frame 2969 / focus losses 2
+Wave 56 / 387 ticks / 7 standing / frame 3037 / focus losses 2
+Wave 57 / 400 ticks / 7 standing / frame 3108 / focus losses 2
+Wave 58 / 388 ticks / 7 standing / frame 3177 / focus losses 2
+Wave 59 / 464 ticks / 7 standing / frame 3258 / focus losses 2
+Wave 60 / 508 ticks / 7 standing / frame 3350 / focus losses 2
+Window wins 60/60 bosses 18/18 focus pauses 1 / failures = 0
+
+longconfirm13
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 4.1 Metal - 91.7 - Compatibility - Using Device: Apple - Apple M5
+
+Wave 1 / 479 ticks / 1 standing / frame 99 / focus losses 1
+Wave 2 / 226 ticks / 2 standing / frame 147 / focus losses 1
+Wave 3 / 165 ticks / 3 standing / frame 198 / focus losses 1
+Wave 4 / 217 ticks / 4 standing / frame 252 / focus losses 1
+Wave 5 / 162 ticks / 5 standing / frame 296 / focus losses 1
+Wave 6 / 173 ticks / 5 standing / frame 336 / focus losses 1
+Wave 7 / 180 ticks / 6 standing / frame 387 / focus losses 1
+Wave 8 / 220 ticks / 6 standing / frame 430 / focus losses 1
+Wave 9 / 180 ticks / 7 standing / frame 482 / focus losses 1
+Wave 10 / 238 ticks / 7 standing / frame 533 / focus losses 1
+Wave 11 / 195 ticks / 7 standing / frame 582 / focus losses 1
+Wave 12 / 181 ticks / 7 standing / frame 623 / focus losses 1
+Wave 13 / 203 ticks / 7 standing / frame 668 / focus losses 1
+Wave 14 / 182 ticks / 7 standing / frame 709 / focus losses 1
+Wave 15 / 240 ticks / 7 standing / frame 761 / focus losses 2
+Wave 16 / 215 ticks / 7 standing / frame 806 / focus losses 2
+Wave 17 / 248 ticks / 7 standing / frame 856 / focus losses 2
+Wave 18 / 217 ticks / 7 standing / frame 901 / focus losses 2
+Wave 19 / 249 ticks / 7 standing / frame 951 / focus losses 2
+Wave 20 / 320 ticks / 7 standing / frame 1013 / focus losses 2
+Wave 21 / 243 ticks / 7 standing / frame 1064 / focus losses 2
+Wave 22 / 212 ticks / 7 standing / frame 1108 / focus losses 2
+Wave 23 / 240 ticks / 7 standing / frame 1157 / focus losses 2
+Wave 24 / 204 ticks / 7 standing / frame 1200 / focus losses 2
+Wave 25 / 272 ticks / 7 standing / frame 1254 / focus losses 2
+Wave 26 / 272 ticks / 7 standing / frame 1308 / focus losses 2
+Wave 27 / 253 ticks / 7 standing / frame 1359 / focus losses 2
+Wave 28 / 278 ticks / 7 standing / frame 1414 / focus losses 2
+Wave 29 / 275 ticks / 7 standing / frame 1469 / focus losses 2
+Wave 30 / 320 ticks / 7 standing / frame 1531 / focus losses 2
+Wave 31 / 244 ticks / 7 standing / frame 1594 / focus losses 2
+Wave 32 / 207 ticks / 7 standing / frame 1637 / focus losses 2
+Wave 33 / 262 ticks / 7 standing / frame 1690 / focus losses 2
+Wave 34 / 240 ticks / 7 standing / frame 1739 / focus losses 2
+Wave 35 / 288 ticks / 7 standing / frame 1796 / focus losses 2
+Wave 36 / 247 ticks / 7 standing / frame 1846 / focus losses 2
+Wave 37 / 288 ticks / 7 standing / frame 1903 / focus losses 2
+Wave 38 / 308 ticks / 7 standing / frame 1963 / focus losses 2
+Wave 39 / 311 ticks / 7 standing / frame 2024 / focus losses 2
+Wave 40 / 407 ticks / 6 standing / frame 2104 / focus losses 2
+Wave 41 / 216 ticks / 7 standing / frame 2151 / focus losses 2
+Wave 42 / 234 ticks / 7 standing / frame 2199 / focus losses 2
+Wave 43 / 251 ticks / 7 standing / frame 2250 / focus losses 2
+Wave 44 / 237 ticks / 7 standing / frame 2298 / focus losses 2
+Wave 45 / 295 ticks / 7 standing / frame 2356 / focus losses 2
+Wave 46 / 295 ticks / 7 standing / frame 2414 / focus losses 2
+Wave 47 / 341 ticks / 7 standing / frame 2480 / focus losses 2
+Wave 48 / 353 ticks / 7 standing / frame 2548 / focus losses 2
+Wave 49 / 321 ticks / 7 standing / frame 2610 / focus losses 2
+Wave 50 / 445 ticks / 6 standing / frame 2693 / focus losses 2
+Wave 51 / 306 ticks / 7 standing / frame 2750 / focus losses 2
+Wave 52 / 271 ticks / 7 standing / frame 2799 / focus losses 2
+Wave 53 / 341 ticks / 7 standing / frame 2860 / focus losses 2
+Wave 54 / 269 ticks / 7 standing / frame 2909 / focus losses 2
+Wave 55 / 335 ticks / 7 standing / frame 2969 / focus losses 2
+Wave 56 / 387 ticks / 7 standing / frame 3037 / focus losses 2
+Wave 57 / 400 ticks / 7 standing / frame 3108 / focus losses 2
+Wave 58 / 388 ticks / 7 standing / frame 3177 / focus losses 2
+Wave 59 / 464 ticks / 7 standing / frame 3258 / focus losses 2
+Wave 60 / 508 ticks / 7 standing / frame 3350 / focus losses 2
+Window wins 60/60 bosses 18/18 focus pauses 1 / failures = 0

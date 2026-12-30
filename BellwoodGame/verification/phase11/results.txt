@@ -1,0 +1,213 @@
+Bellwood Watch  /  Phase 11  /  Godot 4.8 stable macOS
+Isolated project copies and temporary QA profiles. Native screenshots 640 x 360.
+Final headless rerun. Exit status 0 for every script. No ERROR or WARNING output.
+
+Headless scripts  34
+arena            Arena failures = 0
+arena_skills     Arena support, targeting and imprints failures = 0
+audio            Audio / music, regions, 37 cues, combat, limits, mute, config / failures = 0
+balance          Balance / 396 formations / 2292 enemy profiles / 215 allies / support, timing, replay / failures = 0
+collection       Field guide / 480 records / 50 honors / filters and recovery / failures = 0
+combat           Automatic combat checks passed.
+command          Command / overflow / recovery / legacy / Pearl / failures = 0
+core_effects     Core combat / 96 paired cases, stack and boundaries / failures = 0
+cores            Core catalog 48 / progression, nudge, credit and replay failures = 0
+encounters       Regional encounters 72/72, enemies 77/77, bosses 18, elites 18 / failures = 0
+enemy_effects    Enemy effects 77/77 / failures = 0
+entry            Entry / two modes, three difficulties, save previews and replay / failures = 0
+fate             15 Fate Stones / 30 cases plus claims, deadlines, saves / failures = 0
+form_effects     215 form encounters and full simulations, 120 cooldowns / failures = 0
+formation        Formation checks passed.
+imprints         Imprint levels 155/155 / failures = 0
+item_effects     Combat failures = 0
+                 Independent combat level checks = 131 / 131
+lodge            Lodge / 73 scores / 15 heirlooms / 90 openings / failures = 0
+long_watch       Long Watch / failures = 0
+                 Difficulty STORY
+                 Continuous victories 60/60, types 77/77
+                 Difficulty STANDARD
+                 Continuous victories 60/60, types 77/77
+                 Difficulty VETERAN
+                 Veteran purchases / marks remaining 73
+                 Continuous victories 60/60, types 77/77
+mastery          Mastery skill checks passed.
+mixed            Masteries 86/86, mixed-party victories 12/12, migration, replacement and replay / failures = 0
+                 STORY victories 12/12
+                 STANDARD victories 12/12
+                 VETERAN victories 12/12
+motion           Motion / 215 allies, 77 foes, feedback, boss, two replays / failures = 0
+polish           Polish / 215 forms, 155 seals, 48 cores, 131 levels, pointer and keyboard hints / failures = 0
+promotion        Promotion checks passed.
+reel             Reel test failures = 0
+regions          Landscapes / six paintings, Classic and 60 route waves / failures = 0
+road             exit 0, no message on success
+roster           215 forms, 120 timed / 86 mastery paths / 43 families rolled / failures = 0
+shop             63 item transaction and inventory checks / failures = 0
+solo             Solo starts, restarts, legacy team and wave 1 / failures = 0
+                 Opening wave / 6 defeated / Ward HP 36.5 / tick 483 / paused false
+trait_flow       Traits / 215 forms / planning, damage, saves and caps / failures = 0
+traits           Preview 31 profiles / 119 trait values / failures = 0
+upgrades         Preview audit 131 levels / failures = 0
+wave             Wave checks passed.
+
+Window scripts  15  /  launches  18
+OpenGL compatibility, Dummy audio driver. Inputs sent to the viewport.
+polish           UI review / window (640, 360) / viewport (640, 360) / failures = 0
+polish           UI review / window (1280, 720) / viewport (640, 360) / failures = 0
+entry            Entry window / tutorial, both slots, pause, options, resume, results / failures = 0
+motion           Motion window / 495 frames / [0, 3, 2, 5, 1, 4] / captures { "ring": 21, "warning": 29, "guard": 53, "volley": 53, "blast": 53, "heal": 60, "fall": 89, "cast": 49, "burn": 127, "quiet": 29 } / focus pauses 0 / failures = 0
+regions          Region window / 6 fields, motion, undo, lock, map and reload / failures = 0
+arena            Window test failures = 0
+collection       Guide, retry, shared discoveries, large party / failures = 0
+balance          Balance window / elite, regular, inspection, boss and next arrival / failures = 0
+shop             Window test failures = 0
+roster           Window test failures = 0
+traits           Traits window / 31 profiles / 119 values / both promotions / absorption / undo / battle / reload / focus pauses 0 / failures = 0
+enemies          Inspected 77 profiles, regional boss victories 18/18, focus pauses 0 / failures = 0
+audio            Audio window / 84 cues / failures = 0
+lodge            Lodge window / fresh / renown 2 / focus pauses 1 / failures = 0
+mixed            Fixed-party window 12/12 / failures = 0
+long             Window wins 60/60 bosses 18/18 focus pauses 2 / failures = 0
+lodge --complete Lodge window / completion / renown 72 / focus pauses 1 / failures = 0
+long repeat      Window wins 60/60 bosses 18/18 focus pauses 0 / failures = 0
+
+story11-mixed window wave trace
+Wave 1 tick 221 paused false outcome 1 modal report defeated 6
+Wave 2 tick 65 paused false outcome 1 modal report defeated 7
+Wave 3 tick 72 paused false outcome 1 modal report defeated 6
+Wave 4 tick 59 paused false outcome 1 modal report defeated 5
+Wave 5 tick 130 paused false outcome 1 modal report defeated 12
+Wave 6 tick 120 paused false outcome 1 modal report defeated 11
+Wave 7 tick 187 paused false outcome 1 modal report defeated 12
+Wave 8 tick 135 paused false outcome 1 modal report defeated 6
+Wave 9 tick 135 paused false outcome 1 modal report defeated 12
+Wave 10 tick 161 paused false outcome 1 modal report defeated 15
+Wave 11 tick 219 paused false outcome 1 modal report defeated 15
+Wave 12 tick 181 paused false outcome 1 modal report defeated 16
+
+story11-long window wave trace
+Wave 1 / 479 ticks / 1 standing / frame 99 / focus losses 1
+Wave 2 / 253 ticks / 2 standing / frame 151 / focus losses 1
+Wave 3 / 157 ticks / 3 standing / frame 201 / focus losses 1
+Wave 4 / 220 ticks / 4 standing / frame 256 / focus losses 1
+Wave 5 / 159 ticks / 5 standing / frame 299 / focus losses 1
+Wave 6 / 175 ticks / 5 standing / frame 339 / focus losses 1
+Wave 7 / 180 ticks / 6 standing / frame 390 / focus losses 1
+Wave 8 / 208 ticks / 6 standing / frame 431 / focus losses 1
+Wave 9 / 186 ticks / 7 standing / frame 484 / focus losses 1
+Wave 10 / 251 ticks / 7 standing / frame 537 / focus losses 1
+Wave 11 / 197 ticks / 7 standing / frame 587 / focus losses 1
+Wave 12 / 186 ticks / 7 standing / frame 629 / focus losses 1
+Wave 13 / 208 ticks / 7 standing / frame 675 / focus losses 1
+Wave 14 / 194 ticks / 7 standing / frame 718 / focus losses 1
+Wave 15 / 240 ticks / 7 standing / frame 769 / focus losses 1
+Wave 16 / 199 ticks / 7 standing / frame 811 / focus losses 1
+Wave 17 / 245 ticks / 7 standing / frame 862 / focus losses 2
+Wave 18 / 201 ticks / 7 standing / frame 904 / focus losses 2
+Wave 19 / 240 ticks / 7 standing / frame 953 / focus losses 2
+Wave 20 / 302 ticks / 7 standing / frame 1012 / focus losses 2
+Wave 21 / 244 ticks / 7 standing / frame 1064 / focus losses 2
+Wave 22 / 227 ticks / 7 standing / frame 1111 / focus losses 2
+Wave 23 / 242 ticks / 7 standing / frame 1160 / focus losses 2
+Wave 24 / 196 ticks / 7 standing / frame 1202 / focus losses 2
+Wave 25 / 276 ticks / 7 standing / frame 1257 / focus losses 2
+Wave 26 / 267 ticks / 7 standing / frame 1310 / focus losses 2
+Wave 27 / 246 ticks / 7 standing / frame 1360 / focus losses 2
+Wave 28 / 265 ticks / 7 standing / frame 1413 / focus losses 2
+Wave 29 / 274 ticks / 7 standing / frame 1468 / focus losses 2
+Wave 30 / 299 ticks / 7 standing / frame 1527 / focus losses 2
+Wave 31 / 245 ticks / 7 standing / frame 1590 / focus losses 2
+Wave 32 / 215 ticks / 7 standing / frame 1635 / focus losses 2
+Wave 33 / 262 ticks / 7 standing / frame 1688 / focus losses 2
+Wave 34 / 230 ticks / 7 standing / frame 1735 / focus losses 2
+Wave 35 / 274 ticks / 7 standing / frame 1790 / focus losses 2
+Wave 36 / 245 ticks / 7 standing / frame 1840 / focus losses 2
+Wave 37 / 284 ticks / 7 standing / frame 1896 / focus losses 2
+Wave 38 / 292 ticks / 7 standing / frame 1954 / focus losses 2
+Wave 39 / 299 ticks / 7 standing / frame 2013 / focus losses 2
+Wave 40 / 409 ticks / 7 standing / frame 2093 / focus losses 2
+Wave 41 / 228 ticks / 7 standing / frame 2142 / focus losses 2
+Wave 42 / 230 ticks / 7 standing / frame 2189 / focus losses 2
+Wave 43 / 263 ticks / 7 standing / frame 4216073 / focus losses 2
+Wave 44 / 204 ticks / 7 standing / frame 4216116 / focus losses 2
+Wave 45 / 284 ticks / 7 standing / frame 4216172 / focus losses 2
+Wave 46 / 307 ticks / 7 standing / frame 4216232 / focus losses 2
+Wave 47 / 326 ticks / 7 standing / frame 4216295 / focus losses 2
+Wave 48 / 312 ticks / 7 standing / frame 4216356 / focus losses 2
+Wave 49 / 332 ticks / 7 standing / frame 4216420 / focus losses 2
+Wave 50 / 472 ticks / 7 standing / frame 4216508 / focus losses 2
+Wave 51 / 257 ticks / 7 standing / frame 4216557 / focus losses 2
+Wave 52 / 285 ticks / 7 standing / frame 4216608 / focus losses 2
+Wave 53 / 316 ticks / 7 standing / frame 4216665 / focus losses 2
+Wave 54 / 245 ticks / 7 standing / frame 4216710 / focus losses 2
+Wave 55 / 331 ticks / 7 standing / frame 4216769 / focus losses 2
+Wave 56 / 396 ticks / 7 standing / frame 4216839 / focus losses 2
+Wave 57 / 414 ticks / 7 standing / frame 4216912 / focus losses 2
+Wave 58 / 344 ticks / 7 standing / frame 4216973 / focus losses 2
+Wave 59 / 412 ticks / 7 standing / frame 4217046 / focus losses 2
+Wave 60 / 487 ticks / 7 standing / frame 7653148 / focus losses 3
+
+recheck11-long window wave trace
+Wave 1 / 479 ticks / 1 standing / frame 99 / focus losses 1
+Wave 2 / 253 ticks / 2 standing / frame 151 / focus losses 1
+Wave 3 / 157 ticks / 3 standing / frame 201 / focus losses 1
+Wave 4 / 220 ticks / 4 standing / frame 256 / focus losses 1
+Wave 5 / 159 ticks / 5 standing / frame 299 / focus losses 1
+Wave 6 / 175 ticks / 5 standing / frame 339 / focus losses 1
+Wave 7 / 180 ticks / 6 standing / frame 390 / focus losses 1
+Wave 8 / 208 ticks / 6 standing / frame 431 / focus losses 1
+Wave 9 / 186 ticks / 7 standing / frame 484 / focus losses 1
+Wave 10 / 251 ticks / 7 standing / frame 537 / focus losses 1
+Wave 11 / 197 ticks / 7 standing / frame 587 / focus losses 1
+Wave 12 / 186 ticks / 7 standing / frame 629 / focus losses 1
+Wave 13 / 208 ticks / 7 standing / frame 675 / focus losses 1
+Wave 14 / 194 ticks / 7 standing / frame 718 / focus losses 1
+Wave 15 / 240 ticks / 7 standing / frame 769 / focus losses 1
+Wave 16 / 199 ticks / 7 standing / frame 811 / focus losses 1
+Wave 17 / 245 ticks / 7 standing / frame 861 / focus losses 1
+Wave 18 / 201 ticks / 7 standing / frame 903 / focus losses 1
+Wave 19 / 240 ticks / 7 standing / frame 952 / focus losses 1
+Wave 20 / 302 ticks / 7 standing / frame 1011 / focus losses 1
+Wave 21 / 244 ticks / 7 standing / frame 1063 / focus losses 1
+Wave 22 / 227 ticks / 7 standing / frame 1110 / focus losses 1
+Wave 23 / 242 ticks / 7 standing / frame 1159 / focus losses 1
+Wave 24 / 196 ticks / 7 standing / frame 1201 / focus losses 1
+Wave 25 / 276 ticks / 7 standing / frame 1256 / focus losses 1
+Wave 26 / 267 ticks / 7 standing / frame 1309 / focus losses 1
+Wave 27 / 246 ticks / 7 standing / frame 1359 / focus losses 1
+Wave 28 / 265 ticks / 7 standing / frame 1412 / focus losses 1
+Wave 29 / 274 ticks / 7 standing / frame 1467 / focus losses 1
+Wave 30 / 299 ticks / 7 standing / frame 1526 / focus losses 1
+Wave 31 / 245 ticks / 7 standing / frame 1589 / focus losses 1
+Wave 32 / 215 ticks / 7 standing / frame 1634 / focus losses 1
+Wave 33 / 262 ticks / 7 standing / frame 1687 / focus losses 1
+Wave 34 / 230 ticks / 7 standing / frame 1734 / focus losses 1
+Wave 35 / 274 ticks / 7 standing / frame 1789 / focus losses 1
+Wave 36 / 245 ticks / 7 standing / frame 1839 / focus losses 1
+Wave 37 / 284 ticks / 7 standing / frame 1895 / focus losses 1
+Wave 38 / 292 ticks / 7 standing / frame 1953 / focus losses 1
+Wave 39 / 299 ticks / 7 standing / frame 2012 / focus losses 1
+Wave 40 / 409 ticks / 7 standing / frame 2092 / focus losses 1
+Wave 41 / 228 ticks / 7 standing / frame 2141 / focus losses 1
+Wave 42 / 230 ticks / 7 standing / frame 2188 / focus losses 1
+Wave 43 / 263 ticks / 7 standing / frame 2241 / focus losses 1
+Wave 44 / 204 ticks / 7 standing / frame 2284 / focus losses 1
+Wave 45 / 284 ticks / 7 standing / frame 2340 / focus losses 1
+Wave 46 / 307 ticks / 7 standing / frame 2400 / focus losses 1
+Wave 47 / 326 ticks / 7 standing / frame 2463 / focus losses 1
+Wave 48 / 312 ticks / 7 standing / frame 2524 / focus losses 1
+Wave 49 / 332 ticks / 7 standing / frame 2588 / focus losses 1
+Wave 50 / 472 ticks / 7 standing / frame 2676 / focus losses 1
+Wave 51 / 257 ticks / 7 standing / frame 2725 / focus losses 1
+Wave 52 / 285 ticks / 7 standing / frame 2776 / focus losses 1
+Wave 53 / 316 ticks / 7 standing / frame 2833 / focus losses 1
+Wave 54 / 245 ticks / 7 standing / frame 2878 / focus losses 1
+Wave 55 / 331 ticks / 7 standing / frame 2937 / focus losses 1
+Wave 56 / 396 ticks / 7 standing / frame 3007 / focus losses 1
+Wave 57 / 414 ticks / 7 standing / frame 3080 / focus losses 1
+Wave 58 / 344 ticks / 7 standing / frame 3141 / focus losses 1
+Wave 59 / 412 ticks / 7 standing / frame 3214 / focus losses 1
+Wave 60 / 487 ticks / 7 standing / frame 3302 / focus losses 1
+
+All 60 Long Watch waves had identical combat tick counts and survivors across both runs.
+The original run had two unusually large gaps between frame counters. See tests/acceptance.md for details.

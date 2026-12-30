@@ -1,0 +1,83 @@
+Bellwood Watch 0.15.0-endless / Godot 4.8 official / isolated profiles
+Full headless sweep / all 39 processes exited 0 without engine errors or warnings
+PASS arena   Arena failures = 0
+PASS arena_skills   Arena support, targeting and imprints failures = 0
+PASS arrival   Field arrivals / 369 checks / failures = 0
+PASS audio   Audio / music, regions, 37 cues, combat, limits, mute, config / failures = 0
+PASS awakening   Seven awakenings / 284 checks / failures = 0
+PASS balance   Balance / 396 formations / 2292 enemy profiles / 215 allies / support, timing, replay / failures = 0
+PASS collection   Field guide / 480 records / 50 honors / filters and recovery / failures = 0
+PASS combat   Automatic combat checks passed.
+PASS command   Command / overflow / recovery / legacy / Pearl / failures = 0
+PASS core_effects   Core combat / 96 paired cases, stack and boundaries / failures = 0
+PASS cores   Core catalog 48 / progression, nudge, credit and replay failures = 0
+PASS encounters   Regional encounters 72/72, enemies 77/77, bosses 18, elites 18 / failures = 0
+PASS endless   Endless / failures = 0
+PASS enemy_effects   Enemy effects 77/77 / failures = 0
+PASS entry   Entry / two modes, three difficulties, save previews and replay / failures = 0
+PASS fate   15 Fate Stones / 30 cases plus claims, deadlines, saves / failures = 0
+PASS form_effects   215 form encounters and full simulations, 120 cooldowns / failures = 0
+PASS formation   Formation checks passed.
+PASS growth   Growth profiles 2150/2150 / awake 86/86 / lock, XP, promotion, undo, retry, replay, both saves / failures = 0
+PASS imprints   Imprint levels 155/155 / failures = 0
+PASS item_effects   Combat failures = 0
+PASS lodge   Lodge / 73 scores / 15 heirlooms / 90 openings / failures = 0
+PASS long_watch   Long Watch / failures = 0
+PASS mastery   Mastery skill checks passed.
+PASS mixed   Masteries 86/86, mixed-party victories 12/12, migration, replacement and replay / failures = 0
+PASS motion   Motion / 215 allies, 77 foes, feedback, boss, two replays / failures = 0
+PASS polish   Polish / 215 forms, 155 seals, 48 cores, 131 levels, pointer and keyboard hints / failures = 0
+PASS promotion   Promotion checks passed.
+PASS reel   Reel test failures = 0
+PASS regions   Landscapes / six paintings, Classic and 60 route waves / failures = 0
+PASS release   Release safety / 42 checks / failures = 0
+PASS road   
+PASS roster   215 forms, 120 timed / 86 mastery paths / 43 families rolled / failures = 0
+PASS shop   63 item transaction and inventory checks / failures = 0
+PASS solo   Solo starts, restarts, legacy team and wave 1 / failures = 0
+PASS trait_flow   Traits / 215 forms / planning, damage, saves and caps / failures = 0
+PASS traits   Preview 31 profiles / 119 trait values / failures = 0
+PASS upgrades   Preview audit 131 levels / failures = 0
+PASS wave   Wave checks passed.
+
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Endless / 90 waves checked / 18 bosses / 24 elites
+STORY / cleared 89 / foes 77 / defeat wave 90 at 850 ticks
+STANDARD / cleared 58 / foes 70 / defeat wave 59 at 1024 ticks
+VETERAN / cleared 56 / foes 70 / defeat wave 57 at 643 ticks
+Endless / failures = 0
+
+Final window runs / fixed frame rates / dummy audio
+long-rerun
+Focus lost on wave 36 at tick 63
+Verified focus pause and resumed wave 36
+Window wins 60/60 bosses 18/18 focus pauses 1 / failures = 0
+endless-rerun
+Focus lost on wave 23 at tick 6
+Verified focus pause and resumed wave 23
+Endless window / wins 58 / bosses 11 / focus pauses 1 / failures = 0
+release-final
+Protected slots / all three campaigns / failures = 0
+entry-final
+Focus lost on wave 1 at tick 145
+Verified focus pause at tick 145 / tapping Resume
+Entry window / tutorial, both slots, pause, options, resume, results / failures = 0
+title-final
+Moonrise / (640, 360) / failures = 0
+mixed-final
+Fixed-party window 12/12 / failures = 0
+
+Earlier Long Watch attempt at wave 22 / paused before the bell
+ERROR: Missing ring2 in 
+Window wins 21/60 bosses 6/18 focus pauses 0 / failures = 1
+The test now checks for focus loss before using the bell and verifies the frozen tick.
+The focus behavior in the game is unchanged.
+
+Export and extracted launcher
+Checked 118 source dependencies and 60-frame pack startup
+a2c6ee19bf104ab32f88cc9b4c7debabdc69247bc8cc621ced8a536432ad9399  builds/Bellwood-Watch-0.15.0-endless.zip
+Packed window / new game, wave 1 victory, save and title, wave 2 restored / PASS
+
+Backup / restored to a separate folder and compared before editing
+b9659e67ff72db281ca72f4ff300940aed2b9f61548dbca8612188fc3a655ca5  backups/before-endless.tar.gz

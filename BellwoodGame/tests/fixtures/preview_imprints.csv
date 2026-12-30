@@ -1,0 +1,32 @@
+id,imprint,rarity,source,trigger,stat,unit,I,II,III,IV,V,effect_template,x,y,width,height,reference_position
+1,Double Nock,Normal,Bow,Every third hit,Echo damage,%,30,40,55,70,90,Fire a second arrow at the same foe for {value} of a basic hit.,0,0,24,24,2
+2,Thorn Line,Normal,Pike,Every basic hit,Piercing hit,%,25,32,40,50,65,Strike one foe directly behind the target for {value} of a basic hit.,24,0,24,24,3
+3,Knot Mallet,Normal,Ward,Every other hit,Heavy hit,%,20,28,36,44,55,Add {value} damage to the second hit in each pair against one foe.,48,0,24,24,1
+4,Coal Skip,Normal,Spark,Every basic hit,Ember spread,%,18,24,30,36,45,Scatter {value} of damage dealt to the nearest other foe within 2 tiles.,72,0,24,24,4
+5,Rising Brook,Normal,Tide,After a defeat,Next hit,%,50,70,90,120,150,Add {value} damage to the next basic hit this wave. Holds one charge.,96,0,24,24,5
+6,Drumroll,Normal,Bell,Repeated hits,Speed per stack,%,3,4,5,6,7,Gain {value} attack speed per hit on one foe. Four stacks. Reset on switch.,120,0,24,24,6
+7,Dust Veil,Advanced,Bow,Every third hit,Healing blocked,%,30,45,60,75,100,Cut healing received by {value} for 3s. Reapplying refreshes the timer.,0,24,24,24,8
+8,Bramble Hook,Advanced,Pike,Every fourth hit,Push distance,tiles,0.4,0.6,0.8,1.0,1.2,Push an ordinary foe back {value}. Stop at the road entrance.,24,24,24,24,9
+9,Stump Lock,Advanced,Ward,Every fifth hit,Root time,s,0.4,0.55,0.7,0.85,1.0,Root the target for {value}. Bosses keep moving.,48,24,24,24,7
+10,Nettle Ink,Advanced,Spark,Every third hit,Burn per tick,HP,2,3,4,5,7,Burn the target for {value} each second for 3s. Ignores armor.,72,24,24,24,10
+11,Shell Pool,Advanced,Tide,First bell ring,Shield duration,s,2,3,4,5,6,Shield the gate for {value}. Block 1 heart of ordinary escape damage once.,96,24,24,24,11
+12,Sap Tithe,Advanced,Bell,Personal defeats,Defeats needed,,12,10,9,8,6,After {value} defeats in a chapter restore 1 gate heart. Once per chapter.,120,24,24,24,12
+13,Reed Arc,Rare,Bow,Every fourth hit,Chain damage,%,20,27,34,42,50,Jump to two more foes within 2 tiles per jump for {value} of a basic hit each.,0,48,24,24,14
+14,Wolf Whistle,Rare,Pike,First hit per foe,Retreat time,s,0.4,0.55,0.7,0.85,1.0,Turn an ordinary foe toward the entrance for {value} at its current speed.,24,48,24,24,15
+15,Burst Husk,Rare,Ward,After a defeat,Blast damage,%,60,80,100,125,150,Hit other foes within 1.5 tiles for {value} of a basic hit at the defeat point.,48,48,24,24,13
+16,Cold Cinder,Rare,Spark,Every third hit,Slow,%,20,25,30,35,40,Slow the target and foes within 1 tile by {value} for 2s.,72,48,24,24,16
+17,High Water,Rare,Tide,First foe past tile 6,Damage bonus,%,15,22,29,36,45,Gain 2 reach and {value} damage for 4s. Once per wave.,96,48,24,24,17
+18,Last Toll,Rare,Bell,After a basic hit,Health cutoff,%,6,8,10,12,15,Finish an ordinary foe at or below {value} of its maximum HP.,120,48,24,24,18
+19,Kite Fall,Legendary,Bow,Every sixth hit,Landing damage,%,90,110,130,155,180,Root an ordinary foe for 1s. On release hit its area within 1 tile for {value} power.,0,72,24,24,20
+20,Glass Twin,Legendary,Pike,First hit per foe,Echo share,%,10,14,18,22,26,For 3s repeat {value} of each basic hit dealt to that foe by another post.,24,72,24,24,21
+21,Fault Ring,Legendary,Ward,When the bell rings,Pulse damage,%,50,65,80,95,115,Hit each road leader for {value} power. Root ordinary targets for 0.5s.,48,72,24,24,19
+22,Star Shower,Legendary,Spark,Every fifth hit,Impact damage,%,80,100,120,140,165,Strike up to three foes near the target within 2 tiles for {value} of a basic hit.,72,72,24,24,22
+23,Spring Back,Legendary,Tide,First gate damage,Return boost,%,20,30,40,50,60,Restore 1 lost heart and gain {value} attack speed for 4s. Once per wave.,96,72,24,24,23
+24,Mirror Chime,Legendary,Bell,During the ring,Double strength,%,20,30,40,50,65,An echo repeats each basic hit at {value} power on the same target.,120,72,24,24,24
+25,Held Noon,Rainbow,Bow,Every eighth hit,Pause time,s,0.6,0.8,1.0,1.2,1.5,Root every ordinary foe in reach across all roads for {value}.,0,96,24,24,26
+26,Lantern Wake,Rainbow,Pike,When the ring ends,Afterimage hit,%,30,40,50,60,75,For 4s an echo hits the leader on this road each second at {value} power.,24,96,24,24,27
+27,Oak Decree,Rainbow,Ward,At wave start,Armor reduction,pts,8,11,14,17,20,Reduce armor on all roads by {value} for 6s. Use the strongest break.,48,96,24,24,25
+28,Kiln Giant,Rainbow,Spark,When the bell rings,Giant strike,%,55,70,85,100,120,A clay giant hits this road at tiles 3 / 6 / 9 for {value} power within 1 tile.,72,96,24,24,28
+29,Salt Rain,Rainbow,Tide,Once each second,Rain damage,%,8,10,12,14,17,Hit all visible foes on this road for {value} of a basic hit while deployed.,96,96,24,24,29
+30,Ghost Choir,Rainbow,Bell,First two defeats,Singer damage,%,15,20,25,30,40,Each defeat adds a singer for 5s. It hits the leader at {value} power every second.,120,96,24,24,30
+31,Pollen Pin,Special,Moth,Every third hit,Slow,%,18,24,30,36,42,Shrink the target for 3s. Slow it by {value} and suppress its healing for 1s.,0,120,24,24,31

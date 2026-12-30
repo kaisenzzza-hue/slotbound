@@ -1,0 +1,30 @@
+# Local editors and OS metadata
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# Godot generates these locally. Keep .import and .uid source sidecars.
+.godot/
+.import/
+export_credentials.cfg
+override.cfg
+*.pck
+
+# Private configuration and player data
+.env
+.env.*
+!.env.example
+bellwood-*.bin
+bellwood-*.bin.prev
+bellwood-*.bin.tmp
+
+# Recovery snapshots and generated outputs
+/BellwoodGame-before-*.tar.gz
+/archive/
+/output/
+/BellwoodGame/backups/*
+!/BellwoodGame/backups/.gdignore
+/BellwoodGame/builds/*
+!/BellwoodGame/builds/.gdignore
